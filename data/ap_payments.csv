@@ -1,0 +1,1201 @@
+payment_id,pay_date,vendor,method,amount,check_no
+P00001,2026-11-11,Summit Facilities Corp,ACH,542.52,
+P00002,2026-11-02,Prairie Staffing Corp,ACH,5443.49,
+P00003,2026-11-17,Cardinal Consulting Inc,CHECK,322.61,50003
+P00004,2026-11-09,Harbor Staffing Co,CHECK,2097.25,50004
+P00005,2026-11-17,Beacon Facilities LLC,ACH,301.66,
+P00006,2026-11-13,Blue Ridge Supply Inc,CHECK,5119.13,50006
+P00007,2026-11-19,Cardinal Staffing LLC,ACH,466.8,
+P00008,2026-11-08,Atlas Electric Group,ACH,335.18,
+P00009,2026-11-26,Northstar Consulting Corp,CHECK,1556.95,50009
+P00010,2026-11-05,Silverline Janitorial Co,ACH,2459.94,
+P00011,2026-11-22,Oakmont Supply Corp,CHECK,955.82,50011
+P00012,2026-11-12,Prairie Staffing Corp,CHECK,315.11,50012
+P00013,2026-11-24,Granite Consulting Co,ACH,3702.23,
+P00014,2026-11-12,Meridian Electric Corp,CHECK,4113.19,50014
+P00015,2026-11-16,Silverline Consulting Group,ACH,587.57,
+P00016,2026-11-20,Liberty Printing LLC,ACH,1028.63,
+P00017,2026-11-21,Oakmont Supply Corp,ACH,1508.91,
+P00018,2026-11-04,Cardinal Printing Company,ACH,1456.52,
+P00019,2026-11-02,Harbor Logistics Group,CHECK,6059.82,50019
+P00020,2026-11-11,Prairie Software Inc,CHECK,557.21,50020
+P00021,2026-11-05,Beacon Consulting Corp,CHECK,2876.85,50021
+P00022,2026-11-08,Blue Ridge Staffing Group,CHECK,942.04,50022
+P00023,2026-11-22,Cardinal Software Co,ACH,3891.33,
+P00024,2026-11-12,Blue Ridge Consulting Co,ACH,2391.68,
+P00025,2026-11-07,Harbor Office Products Company,ACH,2904.58,
+P00026,2026-11-02,Atlas Software Group,CHECK,3685.79,50026
+P00027,2026-11-03,Atlas Electric Co,ACH,1231.58,
+P00028,2026-11-02,Granite Consulting Co,CHECK,1292.1,50028
+P00029,2026-11-02,Granite Logistics Co,CHECK,1603.15,50029
+P00030,2026-11-02,Granite Staffing Company,CHECK,1263.61,50030
+P00031,2026-11-18,Evergreen Printing LLC,ACH,1677.01,
+P00032,2026-11-18,Frontier Supply Co,ACH,1143.75,
+P00033,2026-11-01,Cardinal Software Co,ACH,3565.6,
+P00034,2026-11-13,Pioneer Janitorial Corp,ACH,1550.17,
+P00035,2026-11-27,Silverline Electric Co,CHECK,898.71,50035
+P00036,2026-11-25,Frontier Logistics LLC,ACH,493.07,
+P00037,2026-11-03,Granite Supply Inc,CHECK,1131.27,50037
+P00038,2026-11-19,Prairie Office Products Inc,ACH,469.61,
+P00039,2026-11-23,Granite Logistics Co,ACH,1608.79,
+P00040,2026-11-01,Evergreen Software LLC,CHECK,669.68,50040
+P00041,2026-11-15,Harbor Printing LLC,CHECK,4664.31,50041
+P00042,2026-11-09,Cardinal Electric Co,CHECK,6057.49,50042
+P00043,2026-11-03,Blue Ridge Printing LLC,CHECK,1297.32,50043
+P00044,2026-11-10,Keystone Office Products Group,ACH,465.62,
+P00045,2026-11-01,Atlas Electric Co,ACH,4546.18,
+P00046,2026-11-09,Blue Ridge Staffing LLC,ACH,609.67,
+P00047,2026-11-11,Acme Printing Inc,ACH,1351.14,
+P00048,2026-11-24,Meridian Electric Corp,ACH,3777.28,
+P00049,2026-11-05,Blue Ridge Logistics Company,ACH,2675.46,
+P00050,2026-11-11,Pioneer Office Products Co,CHECK,1343.77,50050
+P00051,2026-11-06,Keystone Supply Company,ACH,515.73,
+P00052,2026-11-16,Pioneer Janitorial Group,ACH,2306.09,
+P00053,2026-11-02,Prairie Staffing Corp,ACH,1414.03,
+P00054,2026-11-12,Atlas Electric Co,CHECK,351.93,50054
+P00055,2026-11-25,Northstar Office Products LLC,ACH,814.68,
+P00056,2026-11-02,Granite Consulting Corp,ACH,34749.23,
+P00057,2026-11-06,Prairie Supply Co,ACH,1607.4,
+P00058,2026-11-18,Northstar Software Company,ACH,631.53,
+P00059,2026-11-06,Blue Ridge Janitorial LLC,CHECK,1717.7,50059
+P00060,2026-11-17,Northstar Consulting Corp,ACH,3580.14,
+P00061,2026-11-15,Meridian Supply Inc,ACH,2107.28,
+P00062,2026-11-22,Summit Office Products Inc,WIRE,129313.05,
+P00063,2026-11-19,Beacon Consulting Corp,ACH,3656.04,
+P00064,2026-11-03,Acme Software Corp,CHECK,1725.42,50064
+P00065,2026-11-25,Acme Staffing Inc,ACH,907.52,
+P00066,2026-11-23,Oakmont Office Products Co,ACH,4514.31,
+P00067,2026-11-10,Granite Consulting Co,ACH,6106.13,
+P00068,2026-11-20,Liberty Printing LLC,CHECK,15063.42,50068
+P00069,2026-11-08,Silverline Software Corp,ACH,2155.26,
+P00070,2026-11-13,Liberty Logistics Group,WIRE,104753.11,
+P00071,2026-11-17,Acme Consulting Company,CHECK,706.27,50071
+P00072,2026-11-04,Frontier Electric LLC,CHECK,2247.44,50072
+P00073,2026-11-26,Silverline Office Products Corp,CHECK,619.17,50073
+P00074,2026-11-06,Harbor Consulting Inc,CHECK,474.73,50074
+P00075,2026-11-21,Frontier Logistics LLC,CHECK,2255.5,50075
+P00076,2026-11-17,Silverline Logistics Company,CHECK,1276.33,50076
+P00077,2026-11-11,Granite Logistics Co,ACH,630.73,
+P00078,2026-11-18,Evergreen Consulting Corp,ACH,696.11,
+P00079,2026-11-21,Silverline Staffing Company,ACH,441.26,
+P00080,2026-11-27,Liberty Electric Co,CHECK,379.86,50080
+P00081,2026-11-15,Silverline Consulting Group,WIRE,67543.64,
+P00082,2026-11-23,Meridian Supply Inc,WIRE,52796.41,
+P00083,2026-11-12,Prairie Software Co,CHECK,600.0,50083
+P00084,2026-11-25,Blue Ridge Office Products Co,ACH,1409.39,
+P00085,2026-11-12,Cardinal Supply Co,CHECK,638.08,50085
+P00086,2026-11-03,Cardinal Staffing Co,ACH,5456.46,
+P00087,2026-11-04,Granite Logistics Co,ACH,1843.36,
+P00088,2026-11-11,Meridian Software Co,ACH,412.91,
+P00089,2026-11-05,Beacon Software Company,ACH,737.98,
+P00090,2026-11-03,Harbor Staffing Co,CHECK,4652.53,50090
+P00091,2026-11-03,Summit Facilities Group,ACH,102.58,
+P00092,2026-11-16,Silverline Consulting Group,ACH,402.29,
+P00093,2026-11-14,Harbor Electric Co,WIRE,106302.32,
+P00094,2026-11-03,Cardinal Supply Co,ACH,85.47,
+P00095,2026-11-01,Pioneer Printing Group,ACH,3340.72,
+P00096,2026-11-17,Acme Software Corp,ACH,1456.66,
+P00097,2026-11-12,Blue Ridge Consulting Co,ACH,1357.88,
+P00098,2026-11-01,Harbor Logistics Group,ACH,4907.92,
+P00099,2026-11-19,Atlas Staffing Co,ACH,4145.14,
+P00100,2026-11-27,Summit Software Company,ACH,501.19,
+P00101,2026-11-16,Pioneer Facilities Company,CHECK,1359.8,50101
+P00102,2026-11-06,Meridian Facilities LLC,ACH,2266.14,
+P00103,2026-11-14,Prairie Consulting Co,ACH,2283.63,
+P00104,2026-11-12,Cardinal Office Products Co,ACH,722.57,
+P00105,2026-11-05,Atlas Consulting Corp,ACH,2939.71,
+P00106,2026-11-23,Meridian Software Co,ACH,817.88,
+P00107,2026-11-12,Silverline Printing Company,ACH,251.63,
+P00108,2026-11-08,Keystone Facilities LLC,ACH,1492.89,
+P00109,2026-11-22,Silverline Staffing LLC,ACH,1263.74,
+P00110,2026-11-17,Atlas Staffing Group,ACH,3642.3,
+P00111,2026-11-02,Granite Consulting Co,CHECK,356.08,50111
+P00112,2026-11-15,Meridian Supply Inc,CHECK,4782.25,50112
+P00113,2026-11-01,Pioneer Printing Group,ACH,1925.11,
+P00114,2026-11-06,Northstar Consulting Corp,WIRE,64792.46,
+P00115,2026-11-15,Summit Supply Corp,WIRE,27768.01,
+P00116,2026-11-17,Atlas Staffing Group,CHECK,1773.42,50116
+P00117,2026-11-15,Keystone Facilities Group,CHECK,1132.08,50117
+P00118,2026-11-24,Liberty Printing LLC,ACH,1844.01,
+P00119,2026-11-11,Blue Ridge Janitorial Inc,ACH,4702.98,
+P00120,2026-11-04,Granite Supply Inc,CHECK,1584.22,50120
+P00121,2026-11-15,Granite Supply Inc,ACH,3825.49,
+P00122,2026-11-12,Cardinal Staffing LLC,ACH,5141.82,
+P00123,2026-11-20,Silverline Software Corp,ACH,1277.85,
+P00124,2026-11-14,Prairie Supply Co,CHECK,2129.16,50124
+P00125,2026-11-19,Blue Ridge Staffing Group,ACH,1801.09,
+P00126,2026-11-24,Frontier Logistics Corp,ACH,5133.93,
+P00127,2026-11-21,Summit Supply Corp,ACH,412.87,
+P00128,2026-11-21,Silverline Electric Inc,CHECK,2458.09,50128
+P00129,2026-11-10,Harbor Electric Co,ACH,2948.13,
+P00130,2026-11-16,Keystone Facilities Group,ACH,4083.7,
+P00131,2026-11-15,Prairie Office Products Group,ACH,721.25,
+P00132,2026-11-13,Blue Ridge Janitorial Inc,ACH,1310.77,
+P00133,2026-11-17,Cardinal Staffing Co,ACH,3857.53,
+P00134,2026-11-01,Pioneer Office Products Co,WIRE,71768.09,
+P00135,2026-11-07,Cardinal Logistics Co,ACH,2034.38,
+P00136,2026-11-12,Silverline Printing Company,ACH,458.66,
+P00137,2026-11-12,Keystone Software Group,ACH,659.71,
+P00138,2026-11-27,Silverline Consulting Group,ACH,3033.95,
+P00139,2026-11-25,Blue Ridge Staffing Co,CHECK,3979.79,50139
+P00140,2026-11-06,Summit Printing Co,ACH,4618.7,
+P00141,2026-11-11,Liberty Electric Corp,CHECK,817.35,50141
+P00142,2026-11-05,Blue Ridge Logistics Company,ACH,956.63,
+P00143,2026-11-17,Beacon Facilities LLC,ACH,6151.23,
+P00144,2026-11-18,Oakmont Office Products Corp,ACH,179.13,
+P00145,2026-11-12,Harbor Staffing Co,CHECK,2592.71,50145
+P00146,2026-11-03,Beacon Software LLC,ACH,392.1,
+P00147,2026-11-15,Silverline Logistics Co,ACH,631.04,
+P00148,2026-11-06,Oakmont Supply Corp,ACH,262.89,
+P00149,2026-11-05,Evergreen Printing LLC,ACH,5076.52,
+P00150,2026-11-15,Keystone Office Products Group,ACH,6702.93,
+P00151,2026-11-10,Silverline Office Products Corp,CHECK,2108.86,50151
+P00152,2026-11-25,Cardinal Software Group,CHECK,742.63,50152
+P00153,2026-11-24,Blue Ridge Logistics Group,ACH,307.34,
+P00154,2026-11-21,Blue Ridge Office Products Co,ACH,890.5,
+P00155,2026-11-22,Blue Ridge Janitorial Inc,CHECK,751.72,50155
+P00156,2026-11-09,Cardinal Software Co,CHECK,1564.88,50156
+P00157,2026-11-07,Meridian Electric Corp,CHECK,1927.68,50157
+P00158,2026-11-25,Acme Staffing Inc,ACH,2529.95,
+P00159,2026-11-10,Silverline Electric Co,CHECK,933.38,50159
+P00160,2026-11-25,Blue Ridge Supply Inc,ACH,933.82,
+P00161,2026-11-06,Blue Ridge Supply Co,ACH,342.49,
+P00162,2026-11-10,Keystone Printing Co,WIRE,83884.66,
+P00163,2026-11-24,Oakmont Software Co,CHECK,2188.68,50163
+P00164,2026-11-26,Silverline Electric Inc,ACH,4193.0,
+P00165,2026-11-26,Acme Facilities LLC,ACH,1620.71,
+P00166,2026-11-04,Prairie Software Inc,CHECK,1837.07,50166
+P00167,2026-11-22,Evergreen Software LLC,ACH,520.09,
+P00168,2026-11-08,Oakmont Consulting Group,CHECK,938.44,50168
+P00169,2026-11-08,Harbor Facilities Co,WIRE,48828.83,
+P00170,2026-11-19,Summit Office Products Inc,ACH,5321.92,
+P00171,2026-11-18,Keystone Office Products Group,ACH,338.63,
+P00172,2026-11-14,Pioneer Janitorial Group,CHECK,1724.5,50172
+P00173,2026-11-06,Atlas Staffing Group,ACH,847.73,
+P00174,2026-11-10,Prairie Consulting Co,CHECK,5940.9,50174
+P00175,2026-11-20,Silverline Electric Co,ACH,7593.64,
+P00176,2026-11-20,Prairie Office Products Group,CHECK,3258.66,50176
+P00177,2026-11-12,Frontier Consulting Company,ACH,1205.79,
+P00178,2026-11-02,Blue Ridge Janitorial Inc,ACH,1359.22,
+P00179,2026-11-25,Keystone Facilities Group,ACH,4662.5,
+P00180,2026-11-13,Blue Ridge Staffing Co,CHECK,2476.5,50180
+P00181,2026-11-17,Pioneer Printing Group,ACH,4861.18,
+P00182,2026-11-25,Evergreen Software LLC,CHECK,11491.86,50182
+P00183,2026-11-22,Blue Ridge Janitorial LLC,CHECK,1071.63,50183
+P00184,2026-11-07,Silverline Software Corp,CHECK,3160.11,50184
+P00185,2026-11-25,Evergreen Software LLC,ACH,425.64,
+P00186,2026-11-12,Atlas Software Group,ACH,2343.77,
+P00187,2026-11-21,Blue Ridge Logistics Company,CHECK,877.65,50187
+P00188,2026-11-04,Harbor Printing LLC,ACH,2116.15,
+P00189,2026-11-11,Acme Electric Corp,CHECK,1171.04,50189
+P00190,2026-11-16,Blue Ridge Consulting Co,ACH,3001.06,
+P00191,2026-11-20,Granite Supply Inc,CHECK,584.78,50191
+P00192,2026-11-27,Silverline Janitorial Inc,ACH,1080.12,
+P00193,2026-11-03,Acme Printing Inc,ACH,239.65,
+P00194,2026-11-11,Silverline Janitorial Inc,ACH,1155.79,
+P00195,2026-11-02,Oakmont Facilities Inc,ACH,537.46,
+P00196,2026-11-03,Keystone Printing Co,CHECK,12070.61,50196
+P00197,2026-11-10,Atlas Logistics Co,ACH,3756.07,
+P00198,2026-11-12,Cardinal Office Products Co,ACH,2606.14,
+P00199,2026-11-10,Silverline Consulting Group,ACH,1101.32,
+P00200,2026-11-04,Beacon Software Company,WIRE,63150.93,
+P00201,2026-11-22,Cardinal Printing Company,ACH,1162.51,
+P00202,2026-11-15,Blue Ridge Office Products Co,ACH,639.46,
+P00203,2026-11-15,Atlas Staffing Group,ACH,4305.33,
+P00204,2026-11-17,Redwood Facilities Corp,ACH,1677.75,
+P00205,2026-11-24,Silverline Staffing LLC,CHECK,1358.63,50205
+P00206,2026-11-03,Oakmont Electric Company,WIRE,35461.2,
+P00207,2026-11-04,Pioneer Janitorial Corp,ACH,172.97,
+P00208,2026-11-19,Cardinal Staffing Co,ACH,677.72,
+P00209,2026-11-03,Blue Ridge Printing LLC,ACH,2344.87,
+P00210,2026-11-02,Keystone Consulting Corp,CHECK,557.68,50210
+P00211,2026-11-23,Pioneer Facilities Company,ACH,685.98,
+P00212,2026-11-15,Redwood Software Inc,ACH,1168.74,
+P00213,2026-11-20,Atlas Electric Group,ACH,1534.14,
+P00214,2026-11-26,Blue Ridge Janitorial Inc,ACH,4674.68,
+P00215,2026-11-13,Liberty Logistics Group,WIRE,170135.65,
+P00216,2026-11-15,Oakmont Consulting Group,CHECK,7757.1,50216
+P00217,2026-11-22,Meridian Electric Corp,ACH,631.18,
+P00218,2026-11-20,Oakmont Consulting Group,ACH,880.05,
+P00219,2026-11-27,Silverline Consulting Group,ACH,1118.81,
+P00220,2026-11-19,Evergreen Printing LLC,CHECK,679.77,50220
+P00221,2026-11-04,Redwood Facilities Corp,ACH,369.07,
+P00222,2026-11-01,Liberty Facilities Group,ACH,296.33,
+P00223,2026-11-07,Atlas Software Group,ACH,355.32,
+P00224,2026-11-11,Atlas Software Group,WIRE,178769.28,
+P00225,2026-11-04,Keystone Software Group,ACH,1513.33,
+P00226,2026-11-03,Evergreen Printing LLC,ACH,2385.39,
+P00227,2026-11-27,Blue Ridge Software Corp,CHECK,8364.96,50227
+P00228,2026-11-09,Liberty Printing LLC,CHECK,986.51,50228
+P00229,2026-11-16,Keystone Office Products Group,ACH,224.14,
+P00230,2026-11-02,Acme Electric Group,CHECK,1529.39,50230
+P00231,2026-11-12,Silverline Printing Company,ACH,2238.89,
+P00232,2026-11-20,Atlas Electric Group,CHECK,1088.49,50232
+P00233,2026-11-12,Prairie Staffing Company,ACH,8113.92,
+P00234,2026-11-22,Keystone Supply Company,ACH,2128.83,
+P00235,2026-11-08,Acme Electric Group,ACH,1846.09,
+P00236,2026-11-27,Frontier Consulting Company,ACH,2256.03,
+P00237,2026-11-24,Cardinal Consulting Inc,ACH,2792.87,
+P00238,2026-11-09,Prairie Staffing Company,ACH,1407.57,
+P00239,2026-11-21,Blue Ridge Consulting Co,ACH,3542.94,
+P00240,2026-11-17,Blue Ridge Logistics Company,CHECK,2849.18,50240
+P00241,2026-11-26,Acme Facilities LLC,ACH,2121.47,
+P00242,2026-11-07,Keystone Printing Co,ACH,2150.47,
+P00243,2026-11-20,Pioneer Office Products Co,ACH,3901.64,
+P00244,2026-11-07,Acme Software Corp,CHECK,489.12,50244
+P00245,2026-11-09,Harbor Electric Co,CHECK,180.02,50245
+P00246,2026-11-08,Blue Ridge Consulting Co,CHECK,1136.74,50246
+P00247,2026-11-03,Acme Software Corp,ACH,553.42,
+P00248,2026-11-24,Prairie Software Co,ACH,6528.64,
+P00249,2026-11-13,Prairie Software Co,WIRE,25195.86,
+P00250,2026-11-17,Atlas Software Group,ACH,3066.6,
+P00251,2026-11-22,Cardinal Staffing Co,ACH,2745.4,
+P00252,2026-11-23,Cardinal Software Co,WIRE,131786.51,
+P00253,2026-11-10,Frontier Supply Co,ACH,6911.69,
+P00254,2026-11-06,Frontier Printing Company,ACH,1293.78,
+P00255,2026-11-08,Prairie Office Products Group,ACH,1566.18,
+P00256,2026-11-26,Granite Consulting Co,ACH,2881.31,
+P00257,2026-11-20,Acme Electric Group,CHECK,502.36,50257
+P00258,2026-11-27,Cardinal Consulting Inc,WIRE,147480.4,
+P00259,2026-11-04,Beacon Facilities LLC,CHECK,1445.53,50259
+P00260,2026-11-22,Acme Software Corp,ACH,4395.99,
+P00261,2026-11-06,Silverline Electric Co,CHECK,14653.85,50261
+P00262,2026-11-19,Prairie Supply Co,ACH,438.03,
+P00263,2026-11-10,Keystone Supply Company,ACH,1828.51,
+P00264,2026-11-19,Frontier Printing Company,CHECK,430.82,50264
+P00265,2026-11-09,Redwood Consulting Corp,CHECK,1541.88,50265
+P00266,2026-11-25,Frontier Janitorial Co,ACH,679.24,
+P00267,2026-11-08,Granite Consulting Co,WIRE,73455.51,
+P00268,2026-11-18,Keystone Consulting Corp,ACH,1872.91,
+P00269,2026-11-08,Silverline Electric Inc,CHECK,1096.35,50269
+P00270,2026-11-21,Keystone Supply Company,ACH,631.11,
+P00271,2026-11-03,Oakmont Staffing Co,ACH,1758.11,
+P00272,2026-11-05,Blue Ridge Logistics Company,ACH,880.04,
+P00273,2026-11-17,Cardinal Office Products Co,ACH,831.89,
+P00274,2026-11-25,Acme Electric Corp,ACH,1538.94,
+P00275,2026-11-08,Beacon Software LLC,ACH,1411.12,
+P00276,2026-11-22,Redwood Office Products Group,CHECK,1852.12,50276
+P00277,2026-11-01,Prairie Printing Corp,ACH,1251.15,
+P00278,2026-11-25,Acme Staffing Inc,ACH,1388.29,
+P00279,2026-11-16,Prairie Office Products Group,ACH,840.53,
+P00280,2026-11-03,Granite Staffing Inc,ACH,5266.5,
+P00281,2026-11-10,Harbor Consulting Inc,ACH,8000.83,
+P00282,2026-11-23,Pioneer Facilities Company,ACH,2201.62,
+P00283,2026-11-08,Silverline Consulting Group,CHECK,2003.56,50283
+P00284,2026-11-21,Beacon Facilities LLC,CHECK,1399.02,50284
+P00285,2026-11-02,Prairie Staffing Corp,ACH,5033.16,
+P00286,2026-11-15,Meridian Electric LLC,ACH,4198.03,
+P00287,2026-11-24,Lakeside Consulting Inc,CHECK,887.76,50287
+P00288,2026-11-10,Granite Logistics Co,ACH,545.54,
+P00289,2026-11-06,Silverline Consulting Group,ACH,1097.59,
+P00290,2026-11-14,Frontier Logistics LLC,ACH,1112.36,
+P00291,2026-11-23,Oakmont Office Products Co,CHECK,910.31,50291
+P00292,2026-11-05,Atlas Consulting Corp,ACH,5582.12,
+P00293,2026-11-19,Prairie Printing Corp,CHECK,1130.95,50293
+P00294,2026-11-06,Atlas Electric Group,ACH,1084.18,
+P00295,2026-11-11,Oakmont Office Products Co,ACH,3803.26,
+P00296,2026-11-03,Cardinal Software Inc,ACH,3158.13,
+P00297,2026-11-20,Redwood Consulting Corp,ACH,995.17,
+P00298,2026-11-16,Liberty Electric Co,ACH,1532.14,
+P00299,2026-11-26,Evergreen Software Inc,WIRE,87376.76,
+P00300,2026-11-19,Harbor Electric Co,WIRE,117582.06,
+P00301,2026-11-14,Acme Staffing Inc,CHECK,2567.56,50301
+P00302,2026-11-23,Cardinal Printing Company,ACH,3770.32,
+P00303,2026-11-22,Granite Staffing Company,CHECK,9727.06,50303
+P00304,2026-11-21,Blue Ridge Staffing Co,CHECK,448.38,50304
+P00305,2026-11-23,Keystone Supply Company,ACH,9054.99,
+P00306,2026-11-20,Cardinal Software Co,ACH,3640.2,
+P00307,2026-11-11,Northstar Software Company,CHECK,1080.17,50307
+P00308,2026-11-16,Atlas Electric Co,WIRE,123496.78,
+P00309,2026-11-26,Silverline Software Corp,CHECK,200.1,50309
+P00310,2026-11-21,Blue Ridge Printing LLC,ACH,519.99,
+P00311,2026-11-12,Blue Ridge Printing LLC,CHECK,1268.93,50311
+P00312,2026-11-17,Lakeside Consulting Inc,CHECK,1895.12,50312
+P00313,2026-11-03,Silverline Logistics Inc,ACH,1533.29,
+P00314,2026-11-08,Liberty Printing LLC,ACH,2783.37,
+P00315,2026-11-19,Atlas Staffing Co,ACH,376.03,
+P00316,2026-11-22,Beacon Software LLC,ACH,5486.89,
+P00317,2026-11-16,Frontier Printing Company,ACH,6363.45,
+P00318,2026-11-12,Keystone Facilities LLC,ACH,492.98,
+P00319,2026-11-02,Redwood Consulting Corp,ACH,2118.87,
+P00320,2026-11-16,Northstar Consulting Corp,CHECK,2174.17,50320
+P00321,2026-11-16,Prairie Staffing Corp,ACH,122.91,
+P00322,2026-11-01,Oakmont Supply Corp,ACH,6174.87,
+P00323,2026-11-05,Evergreen Printing LLC,CHECK,3225.98,50323
+P00324,2026-11-03,Liberty Electric Co,ACH,5197.34,
+P00325,2026-11-16,Liberty Facilities Group,ACH,1682.71,
+P00326,2026-11-12,Pioneer Facilities Corp,CHECK,1153.28,50326
+P00327,2026-11-22,Evergreen Office Products Inc,WIRE,46674.54,
+P00328,2026-11-20,Keystone Printing Co,ACH,2006.9,
+P00329,2026-11-05,Lakeside Consulting Inc,WIRE,112476.26,
+P00330,2026-11-01,Acme Facilities LLC,ACH,2068.76,
+P00331,2026-11-15,Meridian Software Co,CHECK,1612.43,50331
+P00332,2026-11-26,Silverline Software Corp,ACH,3531.07,
+P00333,2026-11-26,Silverline Electric Inc,ACH,484.22,
+P00334,2026-11-15,Blue Ridge Staffing Co,ACH,1778.43,
+P00335,2026-11-25,Acme Staffing Inc,CHECK,1287.34,50335
+P00336,2026-11-12,Blue Ridge Software Corp,CHECK,1525.29,50336
+P00337,2026-11-13,Silverline Staffing Company,ACH,238.85,
+P00338,2026-11-01,Prairie Printing Corp,ACH,1580.57,
+P00339,2026-11-06,Silverline Logistics Company,CHECK,340.46,50339
+P00340,2026-11-07,Liberty Logistics Group,ACH,2548.95,
+P00341,2026-11-12,Meridian Electric LLC,CHECK,2011.91,50341
+P00342,2026-11-26,Evergreen Consulting Corp,CHECK,3480.8,50342
+P00343,2026-11-02,Liberty Electric Corp,ACH,3104.3,
+P00344,2026-11-08,Pioneer Janitorial Corp,WIRE,168387.83,
+P00345,2026-11-06,Prairie Office Products Inc,CHECK,940.13,50345
+P00346,2026-11-07,Granite Staffing Inc,CHECK,3565.72,50346
+P00347,2026-11-11,Oakmont Supply Corp,WIRE,22496.24,
+P00348,2026-11-19,Oakmont Office Products Corp,ACH,6419.53,
+P00349,2026-11-11,Lakeside Consulting Inc,CHECK,3661.42,50349
+P00350,2026-11-03,Prairie Consulting Co,CHECK,712.77,50350
+P00351,2026-11-07,Keystone Office Products Group,CHECK,3764.56,50351
+P00352,2026-11-02,Oakmont Supply Corp,WIRE,171876.17,
+P00353,2026-11-09,Beacon Software Company,ACH,1347.04,
+P00354,2026-11-05,Evergreen Software Inc,ACH,1000.93,
+P00355,2026-11-05,Blue Ridge Consulting Co,ACH,363.82,
+P00356,2026-11-14,Silverline Printing Company,CHECK,2807.65,50356
+P00357,2026-11-14,Blue Ridge Staffing Group,ACH,197.9,
+P00358,2026-11-07,Granite Logistics Co,CHECK,2089.25,50358
+P00359,2026-11-03,Summit Facilities Group,ACH,5212.16,
+P00360,2026-11-13,Meridian Software Company,ACH,375.78,
+P00361,2026-11-06,Blue Ridge Supply Inc,ACH,950.24,
+P00362,2026-11-20,Northstar Office Products LLC,CHECK,3915.87,50362
+P00363,2026-11-15,Meridian Supply Inc,ACH,4147.13,
+P00364,2026-11-16,Silverline Logistics Co,CHECK,1665.43,50364
+P00365,2026-11-21,Beacon Facilities LLC,CHECK,1113.04,50365
+P00366,2026-11-14,Pioneer Janitorial Corp,ACH,849.48,
+P00367,2026-11-18,Liberty Printing LLC,CHECK,1020.01,50367
+P00368,2026-11-09,Granite Staffing Inc,ACH,242.93,
+P00369,2026-11-06,Oakmont Staffing Co,ACH,1466.08,
+P00370,2026-11-05,Oakmont Office Products Co,WIRE,21368.67,
+P00371,2026-11-25,Cardinal Staffing Co,CHECK,1243.37,50371
+P00372,2026-11-23,Keystone Consulting Corp,WIRE,49258.24,
+P00373,2026-11-27,Northstar Software Company,CHECK,2233.03,50373
+P00374,2026-11-11,Cardinal Printing Co,CHECK,3241.86,50374
+P00375,2026-11-15,Cardinal Printing Company,ACH,8973.52,
+P00376,2026-11-03,Evergreen Printing LLC,CHECK,7054.8,50376
+P00377,2026-11-14,Summit Printing Co,ACH,193.14,
+P00378,2026-11-27,Prairie Facilities Inc,ACH,2952.06,
+P00379,2026-11-08,Prairie Staffing Corp,ACH,3898.58,
+P00380,2026-11-15,Prairie Office Products Inc,ACH,2556.65,
+P00381,2026-11-20,Silverline Office Products Corp,ACH,1440.39,
+P00382,2026-11-06,Prairie Staffing Corp,ACH,3779.71,
+P00383,2026-11-07,Liberty Printing LLC,CHECK,1941.55,50383
+P00384,2026-11-27,Prairie Staffing Corp,ACH,2493.72,
+P00385,2026-11-12,Harbor Printing LLC,ACH,369.64,
+P00386,2026-11-19,Granite Supply Inc,ACH,247.53,
+P00387,2026-11-05,Keystone Facilities Group,CHECK,484.43,50387
+P00388,2026-11-10,Liberty Facilities Group,ACH,3631.15,
+P00389,2026-11-21,Redwood Consulting Corp,WIRE,101934.02,
+P00390,2026-11-17,Northstar Software Company,CHECK,10385.19,50390
+P00391,2026-11-03,Keystone Facilities Group,ACH,2189.64,
+P00392,2026-11-26,Harbor Facilities Co,CHECK,1951.57,50392
+P00393,2026-11-27,Oakmont Staffing Co,ACH,523.15,
+P00394,2026-11-06,Cardinal Office Products Co,ACH,381.61,
+P00395,2026-11-03,Harbor Office Products Company,WIRE,160758.07,
+P00396,2026-11-15,Acme Staffing Inc,ACH,598.81,
+P00397,2026-11-14,Silverline Janitorial Inc,CHECK,1692.99,50397
+P00398,2026-11-26,Atlas Logistics Co,CHECK,648.77,50398
+P00399,2026-11-09,Redwood Office Products Group,ACH,1861.84,
+P00400,2026-11-13,Cardinal Consulting Inc,CHECK,4506.46,50400
+P00401,2026-11-10,Keystone Consulting Corp,ACH,3428.57,
+P00402,2026-11-06,Blue Ridge Supply Co,CHECK,651.75,50402
+P00403,2026-11-27,Granite Consulting Corp,WIRE,109208.33,
+P00404,2026-11-03,Summit Facilities Group,ACH,1550.02,
+P00405,2026-11-24,Frontier Logistics Corp,ACH,7245.9,
+P00406,2026-11-20,Cardinal Electric Co,WIRE,142370.67,
+P00407,2026-11-14,Keystone Office Products Group,ACH,800.87,
+P00408,2026-11-20,Silverline Electric Inc,ACH,3648.37,
+P00409,2026-11-20,Keystone Facilities LLC,ACH,1333.36,
+P00410,2026-11-24,Harbor Consulting Inc,ACH,9537.41,
+P00411,2026-11-07,Frontier Supply Co,ACH,1600.28,
+P00412,2026-11-27,Cardinal Printing Company,WIRE,53100.01,
+P00413,2026-11-06,Liberty Electric Co,CHECK,1383.58,50413
+P00414,2026-11-20,Blue Ridge Staffing LLC,CHECK,2854.58,50414
+P00415,2026-11-26,Northstar Software Company,ACH,5656.13,
+P00416,2026-11-08,Silverline Staffing Company,ACH,7160.73,
+P00417,2026-11-20,Oakmont Facilities Inc,CHECK,2768.34,50417
+P00418,2026-11-15,Silverline Software Corp,ACH,982.55,
+P00419,2026-11-01,Cardinal Office Products Co,ACH,1322.63,
+P00420,2026-11-19,Harbor Logistics Group,ACH,4252.7,
+P00421,2026-11-24,Blue Ridge Logistics Company,ACH,3083.42,
+P00422,2026-11-16,Blue Ridge Janitorial LLC,ACH,1848.06,
+P00423,2026-11-25,Harbor Staffing Co,ACH,1735.39,
+P00424,2026-11-10,Blue Ridge Staffing LLC,ACH,1176.47,
+P00425,2026-11-20,Blue Ridge Staffing Group,ACH,2263.06,
+P00426,2026-11-27,Silverline Logistics Co,CHECK,451.7,50426
+P00427,2026-11-20,Cardinal Staffing LLC,WIRE,73463.02,
+P00428,2026-11-12,Keystone Software Group,ACH,2529.18,
+P00429,2026-11-11,Cardinal Printing Company,CHECK,602.18,50429
+P00430,2026-11-26,Pioneer Printing Group,ACH,3161.28,
+P00431,2026-11-09,Keystone Facilities LLC,ACH,331.66,
+P00432,2026-11-10,Frontier Facilities Corp,CHECK,379.54,50432
+P00433,2026-11-21,Meridian Electric LLC,CHECK,2175.13,50433
+P00434,2026-11-18,Pioneer Software Co,ACH,8143.08,
+P00435,2026-11-21,Redwood Office Products Group,ACH,2809.08,
+P00436,2026-11-02,Evergreen Software Inc,CHECK,2518.91,50436
+P00437,2026-11-19,Blue Ridge Supply Co,ACH,1355.82,
+P00438,2026-11-26,Keystone Printing Co,ACH,816.47,
+P00439,2026-11-13,Evergreen Office Products Inc,ACH,3410.26,
+P00440,2026-11-27,Frontier Electric LLC,CHECK,857.23,50440
+P00441,2026-11-23,Atlas Electric Group,ACH,2010.58,
+P00442,2026-11-16,Northstar Office Products LLC,CHECK,1208.56,50442
+P00443,2026-11-12,Acme Staffing Inc,ACH,3718.07,
+P00444,2026-11-06,Liberty Electric Corp,CHECK,359.72,50444
+P00445,2026-11-21,Silverline Janitorial Co,CHECK,1876.06,50445
+P00446,2026-11-15,Atlas Software Inc,CHECK,1770.32,50446
+P00447,2026-11-15,Redwood Office Products Group,ACH,1546.57,
+P00448,2026-11-19,Blue Ridge Staffing LLC,ACH,225.87,
+P00449,2026-11-13,Granite Printing Inc,WIRE,47079.79,
+P00450,2026-11-13,Silverline Logistics Company,CHECK,1405.31,50450
+P00451,2026-11-02,Silverline Staffing LLC,ACH,3690.96,
+P00452,2026-11-10,Meridian Staffing Group,ACH,223.59,
+P00453,2026-11-23,Pioneer Facilities Company,ACH,418.1,
+P00454,2026-11-05,Silverline Staffing LLC,ACH,1280.87,
+P00455,2026-11-05,Blue Ridge Software Corp,ACH,5730.65,
+P00456,2026-11-27,Summit Facilities Group,ACH,708.37,
+P00457,2026-11-01,Acme Staffing Inc,CHECK,345.3,50457
+P00458,2026-11-09,Granite Staffing Company,WIRE,134081.01,
+P00459,2026-11-18,Silverline Janitorial Co,CHECK,191.9,50459
+P00460,2026-11-01,Harbor Office Products Company,ACH,1799.87,
+P00461,2026-11-24,Cardinal Consulting Inc,ACH,540.13,
+P00462,2026-11-02,Harbor Logistics Group,ACH,875.66,
+P00463,2026-11-15,Silverline Logistics Co,ACH,4059.03,
+P00464,2026-11-13,Cardinal Software Group,WIRE,21526.69,
+P00465,2026-11-24,Blue Ridge Janitorial Inc,ACH,216.03,
+P00466,2026-11-17,Atlas Staffing Co,ACH,529.16,
+P00467,2026-11-08,Oakmont Facilities Inc,ACH,717.54,
+P00468,2026-11-03,Blue Ridge Logistics Group,CHECK,6352.18,50468
+P00469,2026-11-12,Liberty Logistics Group,WIRE,20910.2,
+P00470,2026-11-03,Blue Ridge Consulting Co,ACH,454.03,
+P00471,2026-11-10,Blue Ridge Supply Inc,WIRE,42511.6,
+P00472,2026-11-20,Pioneer Office Products Co,ACH,1222.51,
+P00473,2026-11-02,Prairie Staffing Corp,ACH,2387.37,
+P00474,2026-11-25,Silverline Janitorial Company,ACH,2195.19,
+P00475,2026-11-06,Harbor Office Products Company,CHECK,317.82,50475
+P00476,2026-11-26,Prairie Staffing Corp,WIRE,57987.5,
+P00477,2026-11-20,Silverline Logistics Company,ACH,1451.11,
+P00478,2026-11-17,Evergreen Software Inc,ACH,3584.95,
+P00479,2026-11-19,Beacon Janitorial Company,ACH,419.44,
+P00480,2026-11-18,Blue Ridge Staffing Group,ACH,104.5,
+P00481,2026-11-24,Redwood Facilities Corp,ACH,6034.01,
+P00482,2026-11-18,Silverline Office Products Corp,CHECK,3416.48,50482
+P00483,2026-11-08,Cardinal Software Co,CHECK,6347.35,50483
+P00484,2026-11-20,Harbor Logistics Group,ACH,7993.21,
+P00485,2026-11-19,Meridian Electric Corp,CHECK,1056.54,50485
+P00486,2026-11-07,Silverline Janitorial Inc,ACH,3140.41,
+P00487,2026-11-02,Meridian Printing Group,ACH,416.88,
+P00488,2026-11-11,Acme Electric Corp,CHECK,2908.03,50488
+P00489,2026-11-20,Cardinal Electric Co,ACH,4162.27,
+P00490,2026-11-26,Cardinal Logistics Co,ACH,278.28,
+P00491,2026-11-19,Blue Ridge Staffing Co,ACH,4293.25,
+P00492,2026-11-25,Cardinal Consulting Inc,CHECK,915.38,50492
+P00493,2026-11-17,Granite Consulting Corp,CHECK,583.54,50493
+P00494,2026-11-25,Prairie Printing Corp,ACH,3716.88,
+P00495,2026-11-05,Oakmont Office Products Co,CHECK,835.71,50495
+P00496,2026-11-10,Liberty Printing LLC,CHECK,2394.45,50496
+P00497,2026-11-09,Granite Staffing Company,ACH,331.63,
+P00498,2026-11-18,Acme Electric Corp,WIRE,44240.37,
+P00499,2026-11-14,Pioneer Software Co,ACH,785.35,
+P00500,2026-11-22,Liberty Logistics Group,ACH,1622.76,
+P00501,2026-11-23,Atlas Logistics Co,WIRE,123024.72,
+P00502,2026-11-19,Summit Facilities Group,ACH,692.41,
+P00503,2026-11-24,Silverline Printing Company,CHECK,1390.49,50503
+P00504,2026-11-25,Cardinal Supply Co,ACH,687.06,
+P00505,2026-11-02,Prairie Software Inc,ACH,2507.17,
+P00506,2026-11-26,Prairie Office Products Group,CHECK,6177.57,50506
+P00507,2026-11-21,Harbor Printing LLC,WIRE,91914.51,
+P00508,2026-11-21,Beacon Software LLC,ACH,1100.18,
+P00509,2026-11-27,Blue Ridge Logistics Group,ACH,6352.31,
+P00510,2026-11-13,Frontier Logistics Corp,ACH,4612.44,
+P00511,2026-11-17,Silverline Office Products Corp,WIRE,147770.48,
+P00512,2026-11-05,Blue Ridge Janitorial Inc,CHECK,5979.17,50512
+P00513,2026-11-19,Blue Ridge Supply Inc,CHECK,9564.33,50513
+P00514,2026-11-26,Liberty Printing LLC,ACH,934.36,
+P00515,2026-11-23,Frontier Consulting Company,CHECK,713.73,50515
+P00516,2026-11-18,Acme Software Corp,ACH,2468.6,
+P00517,2026-11-21,Oakmont Software Co,CHECK,548.91,50517
+P00518,2026-11-26,Cardinal Staffing LLC,ACH,601.43,
+P00519,2026-11-13,Blue Ridge Software Corp,WIRE,128516.18,
+P00520,2026-11-26,Silverline Staffing LLC,CHECK,3242.19,50520
+P00521,2026-11-25,Blue Ridge Janitorial LLC,ACH,1786.83,
+P00522,2026-11-02,Silverline Janitorial Company,ACH,251.0,
+P00523,2026-11-09,Northstar Consulting Corp,CHECK,608.48,50523
+P00524,2026-11-27,Summit Software Company,ACH,2097.07,
+P00525,2026-11-04,Granite Printing Inc,ACH,897.74,
+P00526,2026-11-04,Prairie Software Inc,ACH,1941.04,
+P00527,2026-11-08,Prairie Printing Corp,CHECK,4367.6,50527
+P00528,2026-11-20,Evergreen Consulting Corp,ACH,2248.96,
+P00529,2026-11-11,Redwood Consulting Corp,ACH,1107.25,
+P00530,2026-11-01,Frontier Logistics Corp,CHECK,593.96,50530
+P00531,2026-11-08,Silverline Janitorial Company,CHECK,4048.98,50531
+P00532,2026-11-02,Liberty Printing LLC,CHECK,762.7,50532
+P00533,2026-11-25,Prairie Software Co,WIRE,113386.15,
+P00534,2026-11-15,Prairie Office Products Inc,WIRE,151072.12,
+P00535,2026-11-10,Granite Supply Inc,ACH,1661.09,
+P00536,2026-11-12,Blue Ridge Janitorial Inc,ACH,1711.99,
+P00537,2026-11-26,Keystone Facilities Group,CHECK,6517.63,50537
+P00538,2026-11-27,Granite Staffing Company,ACH,693.9,
+P00539,2026-11-24,Cardinal Consulting Inc,ACH,3687.9,
+P00540,2026-11-17,Oakmont Office Products Corp,ACH,3354.3,
+P00541,2026-11-05,Liberty Logistics Group,ACH,4272.45,
+P00542,2026-11-18,Beacon Software Company,ACH,2332.25,
+P00543,2026-11-17,Beacon Janitorial Company,CHECK,1556.28,50543
+P00544,2026-11-20,Blue Ridge Facilities Group,ACH,2679.23,
+P00545,2026-11-06,Meridian Software Co,WIRE,176918.84,
+P00546,2026-11-09,Atlas Staffing Co,ACH,241.49,
+P00547,2026-11-18,Liberty Office Products LLC,CHECK,4768.89,50547
+P00548,2026-11-04,Silverline Consulting Group,WIRE,171281.04,
+P00549,2026-11-13,Blue Ridge Consulting Co,ACH,948.04,
+P00550,2026-11-15,Acme Printing Inc,CHECK,512.98,50550
+P00551,2026-11-02,Summit Software Company,ACH,1573.56,
+P00552,2026-11-18,Blue Ridge Facilities Group,ACH,2261.19,
+P00553,2026-11-25,Harbor Consulting Inc,CHECK,3435.24,50553
+P00554,2026-11-15,Blue Ridge Staffing LLC,ACH,7722.86,
+P00555,2026-11-05,Evergreen Printing LLC,ACH,10985.68,
+P00556,2026-11-10,Beacon Consulting Corp,CHECK,1047.76,50556
+P00557,2026-11-22,Blue Ridge Software Corp,ACH,5630.55,
+P00558,2026-11-14,Evergreen Office Products Inc,ACH,3382.84,
+P00559,2026-11-27,Blue Ridge Staffing Group,ACH,2818.18,
+P00560,2026-11-10,Summit Office Products Inc,ACH,3780.08,
+P00561,2026-11-02,Blue Ridge Janitorial Inc,ACH,9099.47,
+P00562,2026-11-02,Pioneer Facilities Corp,ACH,2200.7,
+P00563,2026-11-02,Keystone Facilities Group,ACH,739.34,
+P00564,2026-11-07,Meridian Electric LLC,CHECK,1973.4,50564
+P00565,2026-11-13,Granite Printing Inc,WIRE,61216.02,
+P00566,2026-11-15,Liberty Electric Co,CHECK,2241.13,50566
+P00567,2026-11-17,Acme Staffing Inc,WIRE,38337.25,
+P00568,2026-11-24,Cardinal Supply Co,ACH,1421.78,
+P00569,2026-11-27,Meridian Staffing Group,WIRE,60568.79,
+P00570,2026-11-04,Lakeside Consulting Inc,ACH,1198.33,
+P00571,2026-11-17,Northstar Consulting Corp,ACH,1427.71,
+P00572,2026-11-09,Harbor Office Products Company,ACH,748.01,
+P00573,2026-11-04,Northstar Software Company,ACH,2537.05,
+P00574,2026-11-20,Silverline Janitorial Co,CHECK,4298.76,50574
+P00575,2026-11-04,Silverline Consulting Group,ACH,4433.52,
+P00576,2026-11-08,Granite Consulting Co,CHECK,6970.98,50576
+P00577,2026-11-21,Frontier Facilities Corp,WIRE,77523.74,
+P00578,2026-11-27,Frontier Electric LLC,ACH,472.28,
+P00579,2026-11-19,Northstar Office Products LLC,ACH,2128.94,
+P00580,2026-11-19,Meridian Electric Corp,ACH,487.4,
+P00581,2026-11-06,Cardinal Software Inc,CHECK,2201.67,50581
+P00582,2026-11-15,Meridian Electric LLC,ACH,1055.01,
+P00583,2026-11-07,Summit Printing Co,CHECK,900.17,50583
+P00584,2026-11-24,Cardinal Printing Company,ACH,1369.7,
+P00585,2026-11-05,Meridian Facilities LLC,ACH,2473.63,
+P00586,2026-11-06,Blue Ridge Staffing LLC,CHECK,3752.25,50586
+P00587,2026-11-21,Meridian Electric Corp,WIRE,69076.95,
+P00588,2026-11-16,Acme Staffing Inc,WIRE,171086.06,
+P00589,2026-11-21,Acme Staffing Inc,ACH,1332.67,
+P00590,2026-11-22,Blue Ridge Software Corp,ACH,571.5,
+P00591,2026-11-21,Liberty Office Products LLC,CHECK,1388.93,50591
+P00592,2026-11-17,Evergreen Printing LLC,ACH,5837.09,
+P00593,2026-11-27,Atlas Consulting Corp,ACH,517.41,
+P00594,2026-11-02,Cardinal Staffing Co,ACH,1119.52,
+P00595,2026-11-17,Cardinal Staffing Co,CHECK,379.15,50595
+P00596,2026-11-08,Meridian Printing Group,ACH,3359.7,
+P00597,2026-11-19,Silverline Janitorial Inc,ACH,3363.09,
+P00598,2026-11-18,Cardinal Consulting Inc,ACH,2974.46,
+P00599,2026-11-16,Blue Ridge Consulting Co,CHECK,566.5,50599
+P00600,2026-11-09,Atlas Logistics Co,CHECK,159.45,50600
+P00601,2026-11-09,Summit Printing Co,CHECK,1544.39,50601
+P00602,2026-11-01,Liberty Logistics Group,ACH,2966.88,
+P00603,2026-11-09,Atlas Staffing Group,ACH,9842.45,
+P00604,2026-11-10,Atlas Software Inc,ACH,693.58,
+P00605,2026-11-18,Cardinal Software Group,ACH,9293.99,
+P00606,2026-11-20,Keystone Supply Company,CHECK,3680.59,50606
+P00607,2026-11-24,Cardinal Printing Co,ACH,1845.39,
+P00608,2026-11-03,Cardinal Software Inc,ACH,1137.74,
+P00609,2026-11-06,Summit Facilities Group,ACH,1552.09,
+P00610,2026-11-07,Beacon Facilities LLC,CHECK,5080.46,50610
+P00611,2026-11-13,Cardinal Logistics Co,CHECK,1898.18,50611
+P00612,2026-11-01,Evergreen Printing LLC,ACH,4070.69,
+P00613,2026-11-14,Beacon Consulting Corp,CHECK,453.59,50613
+P00614,2026-11-16,Liberty Facilities Group,CHECK,2791.4,50614
+P00615,2026-11-16,Pioneer Facilities Company,ACH,1069.86,
+P00616,2026-11-23,Frontier Logistics LLC,ACH,244.31,
+P00617,2026-11-20,Atlas Consulting Corp,ACH,7971.47,
+P00618,2026-11-23,Oakmont Staffing Co,CHECK,304.94,50618
+P00619,2026-11-06,Blue Ridge Consulting Co,ACH,6636.42,
+P00620,2026-11-06,Liberty Office Products LLC,CHECK,4030.04,50620
+P00621,2026-11-03,Blue Ridge Staffing Co,ACH,3047.48,
+P00622,2026-11-06,Meridian Software Co,WIRE,87552.8,
+P00623,2026-11-04,Prairie Supply Co,CHECK,417.19,50623
+P00624,2026-11-06,Harbor Consulting Inc,CHECK,3427.31,50624
+P00625,2026-11-18,Acme Facilities LLC,ACH,2845.2,
+P00626,2026-11-02,Liberty Electric Corp,ACH,4414.6,
+P00627,2026-11-07,Beacon Software Company,CHECK,265.46,50627
+P00628,2026-11-11,Oakmont Office Products Co,ACH,9450.33,
+P00629,2026-11-21,Meridian Consulting LLC,ACH,5660.5,
+P00630,2026-11-21,Summit Printing Co,ACH,2851.95,
+P00631,2026-11-15,Blue Ridge Facilities Group,ACH,5015.66,
+P00632,2026-11-08,Evergreen Office Products Inc,CHECK,84.71,50632
+P00633,2026-11-19,Blue Ridge Logistics Group,ACH,1348.17,
+P00634,2026-11-16,Summit Facilities Corp,ACH,415.14,
+P00635,2026-11-22,Blue Ridge Facilities Group,CHECK,19499.5,50635
+P00636,2026-11-04,Blue Ridge Logistics Group,CHECK,965.83,50636
+P00637,2026-11-10,Meridian Software Co,ACH,3245.27,
+P00638,2026-11-08,Harbor Printing LLC,ACH,2399.56,
+P00639,2026-11-24,Oakmont Supply Corp,CHECK,2018.01,50639
+P00640,2026-11-04,Evergreen Software Inc,CHECK,830.16,50640
+P00641,2026-11-11,Summit Software Company,ACH,1492.89,
+P00642,2026-11-11,Oakmont Office Products Co,CHECK,1498.86,50642
+P00643,2026-11-06,Acme Printing Inc,ACH,555.81,
+P00644,2026-11-26,Meridian Software Company,CHECK,270.89,50644
+P00645,2026-11-01,Frontier Facilities Corp,ACH,2259.67,
+P00646,2026-11-27,Blue Ridge Printing LLC,ACH,2039.21,
+P00647,2026-11-01,Frontier Consulting Company,CHECK,2032.04,50647
+P00648,2026-11-21,Frontier Logistics Corp,CHECK,298.45,50648
+P00649,2026-11-14,Silverline Logistics Company,ACH,1208.11,
+P00650,2026-11-23,Keystone Software Group,CHECK,1603.66,50650
+P00651,2026-11-02,Cardinal Software Inc,CHECK,855.13,50651
+P00652,2026-11-24,Acme Consulting Company,CHECK,3264.23,50652
+P00653,2026-11-14,Pioneer Facilities Company,WIRE,94641.63,
+P00654,2026-11-02,Pioneer Printing Group,CHECK,2957.78,50654
+P00655,2026-11-23,Cardinal Staffing Co,CHECK,2716.15,50655
+P00656,2026-11-03,Blue Ridge Staffing LLC,ACH,1447.13,
+P00657,2026-11-08,Prairie Office Products Group,ACH,449.89,
+P00658,2026-11-11,Granite Printing Corp,ACH,3691.58,
+P00659,2026-11-17,Acme Facilities LLC,ACH,3551.71,
+P00660,2026-11-03,Blue Ridge Janitorial Inc,ACH,1723.34,
+P00661,2026-11-07,Blue Ridge Staffing Co,CHECK,2176.28,50661
+P00662,2026-11-11,Beacon Software LLC,ACH,4155.48,
+P00663,2026-11-18,Meridian Facilities LLC,CHECK,5428.55,50663
+P00664,2026-11-24,Harbor Consulting Inc,CHECK,1644.54,50664
+P00665,2026-11-20,Oakmont Software Co,CHECK,921.27,50665
+P00666,2026-11-15,Meridian Electric Corp,WIRE,39763.51,
+P00667,2026-11-24,Acme Consulting Company,ACH,361.21,
+P00668,2026-11-08,Granite Staffing Company,CHECK,9410.43,50668
+P00669,2026-11-16,Pioneer Software Co,ACH,740.55,
+P00670,2026-11-23,Granite Staffing Inc,CHECK,3722.33,50670
+P00671,2026-11-17,Acme Facilities LLC,ACH,8790.72,
+P00672,2026-11-07,Keystone Office Products Group,CHECK,1151.76,50672
+P00673,2026-11-03,Silverline Staffing Company,ACH,2234.41,
+P00674,2026-11-25,Harbor Electric Co,CHECK,2194.74,50674
+P00675,2026-11-15,Blue Ridge Software Corp,ACH,1699.92,
+P00676,2026-11-26,Granite Consulting Co,ACH,491.75,
+P00677,2026-11-27,Lakeside Office Products Inc,ACH,1679.85,
+P00678,2026-11-24,Silverline Logistics Inc,ACH,1083.94,
+P00679,2026-11-07,Prairie Staffing Corp,ACH,3935.67,
+P00680,2026-11-15,Beacon Software LLC,CHECK,2504.17,50680
+P00681,2026-11-11,Blue Ridge Office Products Co,ACH,3985.8,
+P00682,2026-11-23,Beacon Software LLC,ACH,574.11,
+P00683,2026-11-12,Atlas Staffing Co,CHECK,435.81,50683
+P00684,2026-11-06,Oakmont Office Products Co,CHECK,1633.67,50684
+P00685,2026-11-21,Beacon Software Company,ACH,1234.28,
+P00686,2026-11-09,Acme Consulting Company,CHECK,1221.43,50686
+P00687,2026-11-24,Cardinal Supply Co,ACH,14064.94,
+P00688,2026-11-14,Evergreen Office Products Inc,ACH,832.09,
+P00689,2026-11-07,Redwood Staffing Co,CHECK,714.69,50689
+P00690,2026-11-25,Pioneer Office Products Co,CHECK,5782.11,50690
+P00691,2026-11-07,Atlas Consulting Corp,CHECK,2434.04,50691
+P00692,2026-11-13,Silverline Logistics Co,CHECK,2527.65,50692
+P00693,2026-11-20,Liberty Logistics Group,ACH,707.26,
+P00694,2026-11-07,Silverline Logistics Inc,ACH,3983.24,
+P00695,2026-11-17,Silverline Printing Company,CHECK,1416.91,50695
+P00696,2026-11-15,Northstar Software Company,CHECK,1697.45,50696
+P00697,2026-11-19,Keystone Printing Co,ACH,1260.33,
+P00698,2026-11-02,Redwood Consulting Corp,ACH,5156.7,
+P00699,2026-11-18,Cardinal Software Co,WIRE,132704.12,
+P00700,2026-11-03,Redwood Consulting Corp,CHECK,1129.46,50700
+P00701,2026-11-07,Evergreen Office Products Inc,ACH,667.08,
+P00702,2026-11-21,Beacon Facilities LLC,CHECK,2271.73,50702
+P00703,2026-11-07,Silverline Logistics Co,ACH,4847.67,
+P00704,2026-11-18,Beacon Janitorial Company,ACH,496.7,
+P00705,2026-11-24,Harbor Office Products Company,ACH,4203.63,
+P00706,2026-11-20,Redwood Office Products Group,WIRE,83349.66,
+P00707,2026-11-18,Frontier Logistics Corp,ACH,1916.4,
+P00708,2026-11-05,Granite Consulting Corp,ACH,712.61,
+P00709,2026-11-11,Prairie Staffing Company,ACH,564.61,
+P00710,2026-11-10,Silverline Staffing LLC,CHECK,1633.92,50710
+P00711,2026-11-27,Prairie Facilities Inc,WIRE,176920.85,
+P00712,2026-11-22,Acme Staffing Inc,WIRE,127457.33,
+P00713,2026-11-03,Blue Ridge Software Corp,ACH,953.46,
+P00714,2026-11-20,Beacon Consulting Corp,CHECK,2893.02,50714
+P00715,2026-11-14,Redwood Consulting Corp,ACH,8140.62,
+P00716,2026-11-12,Harbor Office Products Company,CHECK,6087.65,50716
+P00717,2026-11-09,Acme Staffing Inc,CHECK,1872.94,50717
+P00718,2026-11-25,Evergreen Software LLC,ACH,1675.31,
+P00719,2026-11-21,Summit Supply Corp,ACH,1637.07,
+P00720,2026-11-25,Atlas Electric Co,ACH,893.92,
+P00721,2026-11-24,Evergreen Consulting Corp,ACH,511.76,
+P00722,2026-11-19,Pioneer Printing Group,ACH,10000.28,
+P00723,2026-11-10,Summit Software Company,CHECK,4335.3,50723
+P00724,2026-11-06,Meridian Printing Group,ACH,6492.52,
+P00725,2026-11-22,Pioneer Software Co,ACH,1019.93,
+P00726,2026-11-14,Prairie Staffing Corp,ACH,7606.6,
+P00727,2026-11-03,Blue Ridge Staffing Group,ACH,1552.99,
+P00728,2026-11-24,Beacon Software LLC,WIRE,177792.16,
+P00729,2026-11-06,Atlas Electric Group,ACH,546.97,
+P00730,2026-11-04,Meridian Software Co,ACH,3085.06,
+P00731,2026-11-07,Summit Software Company,CHECK,4102.14,50731
+P00732,2026-11-27,Blue Ridge Logistics Group,ACH,3056.57,
+P00733,2026-11-13,Granite Printing Inc,ACH,1188.55,
+P00734,2026-11-02,Beacon Janitorial Company,CHECK,4597.52,50734
+P00735,2026-11-09,Northstar Software Company,ACH,2567.08,
+P00736,2026-11-11,Lakeside Office Products Inc,ACH,2864.3,
+P00737,2026-11-10,Keystone Software Group,CHECK,2129.62,50737
+P00738,2026-11-01,Keystone Facilities LLC,ACH,687.93,
+P00739,2026-11-11,Blue Ridge Logistics Group,CHECK,3402.21,50739
+P00740,2026-11-26,Prairie Staffing Corp,ACH,770.37,
+P00741,2026-11-17,Acme Electric Corp,WIRE,148527.83,
+P00742,2026-11-15,Oakmont Facilities Inc,ACH,374.68,
+P00743,2026-11-18,Summit Printing Co,CHECK,1146.63,50743
+P00744,2026-11-17,Keystone Facilities LLC,ACH,1773.48,
+P00745,2026-11-11,Acme Facilities LLC,ACH,1270.29,
+P00746,2026-11-13,Silverline Electric Co,ACH,2323.18,
+P00747,2026-11-03,Meridian Printing Group,ACH,534.57,
+P00748,2026-11-12,Beacon Consulting Corp,ACH,1573.94,
+P00749,2026-11-22,Acme Electric Group,ACH,8623.11,
+P00750,2026-11-27,Pioneer Software Co,ACH,537.59,
+P00751,2026-11-07,Blue Ridge Staffing Co,CHECK,826.95,50751
+P00752,2026-11-06,Frontier Janitorial Co,WIRE,21801.95,
+P00753,2026-11-12,Cardinal Software Group,CHECK,3499.22,50753
+P00754,2026-11-06,Prairie Printing Corp,ACH,2978.21,
+P00755,2026-11-24,Harbor Office Products Company,ACH,429.65,
+P00756,2026-11-17,Blue Ridge Consulting Co,ACH,7094.29,
+P00757,2026-11-16,Blue Ridge Software Corp,ACH,1898.87,
+P00758,2026-11-11,Acme Printing Inc,ACH,1692.96,
+P00759,2026-11-26,Liberty Office Products LLC,ACH,183.2,
+P00760,2026-11-26,Liberty Electric Co,ACH,1207.83,
+P00761,2026-11-05,Granite Printing Corp,ACH,1735.95,
+P00762,2026-11-09,Meridian Staffing Group,ACH,25460.16,
+P00763,2026-11-06,Harbor Office Products Company,ACH,10869.27,
+P00764,2026-11-06,Blue Ridge Facilities Group,CHECK,5853.45,50764
+P00765,2026-11-12,Keystone Software Group,ACH,2921.23,
+P00766,2026-11-21,Blue Ridge Janitorial LLC,CHECK,2573.57,50766
+P00767,2026-11-09,Evergreen Office Products Inc,ACH,5246.22,
+P00768,2026-11-08,Evergreen Consulting Corp,ACH,2747.99,
+P00769,2026-11-02,Liberty Facilities Group,ACH,397.38,
+P00770,2026-11-12,Liberty Electric Corp,ACH,253.71,
+P00771,2026-11-17,Northstar Software Company,ACH,497.78,
+P00772,2026-11-02,Frontier Logistics LLC,ACH,2136.31,
+P00773,2026-11-03,Blue Ridge Supply Co,CHECK,1948.36,50773
+P00774,2026-11-04,Acme Consulting Company,ACH,2055.27,
+P00775,2026-11-19,Summit Supply Corp,CHECK,1363.82,50775
+P00776,2026-11-26,Lakeside Consulting Inc,ACH,879.64,
+P00777,2026-11-22,Silverline Electric Co,ACH,967.63,
+P00778,2026-11-01,Silverline Office Products Corp,CHECK,1414.29,50778
+P00779,2026-11-17,Northstar Consulting Corp,ACH,3356.01,
+P00780,2026-11-03,Cardinal Software Inc,ACH,1359.16,
+P00781,2026-11-01,Prairie Software Co,ACH,12495.32,
+P00782,2026-11-06,Prairie Consulting Co,CHECK,2057.11,50782
+P00783,2026-11-25,Meridian Supply Inc,WIRE,71180.82,
+P00784,2026-11-09,Prairie Office Products Group,CHECK,280.57,50784
+P00785,2026-11-19,Blue Ridge Janitorial Inc,CHECK,163.59,50785
+P00786,2026-11-07,Evergreen Software LLC,CHECK,7375.96,50786
+P00787,2026-11-24,Redwood Software Inc,CHECK,9183.49,50787
+P00788,2026-11-10,Evergreen Software LLC,ACH,4433.07,
+P00789,2026-11-05,Prairie Staffing Company,WIRE,130250.77,
+P00790,2026-11-07,Harbor Printing LLC,ACH,805.06,
+P00791,2026-11-19,Silverline Staffing LLC,ACH,1236.14,
+P00792,2026-11-27,Frontier Consulting Company,ACH,2004.27,
+P00793,2026-11-18,Oakmont Facilities Inc,ACH,412.42,
+P00794,2026-11-21,Oakmont Software Co,ACH,762.11,
+P00795,2026-11-16,Prairie Printing Corp,ACH,666.57,
+P00796,2026-11-17,Frontier Logistics LLC,CHECK,2893.25,50796
+P00797,2026-11-09,Cardinal Electric Co,CHECK,1899.11,50797
+P00798,2026-11-01,Oakmont Supply Corp,ACH,5480.32,
+P00799,2026-11-15,Summit Software Company,ACH,1718.19,
+P00800,2026-11-17,Meridian Consulting LLC,CHECK,1548.65,50800
+P00801,2026-11-24,Blue Ridge Supply Co,ACH,2012.26,
+P00802,2026-11-02,Evergreen Consulting Corp,CHECK,2965.99,50802
+P00803,2026-11-27,Atlas Logistics Co,WIRE,95686.16,
+P00804,2026-11-25,Granite Supply Inc,ACH,479.52,
+P00805,2026-11-04,Silverline Logistics Co,ACH,2702.7,
+P00806,2026-11-18,Granite Staffing Inc,ACH,1165.19,
+P00807,2026-11-14,Blue Ridge Facilities Group,CHECK,861.21,50807
+P00808,2026-11-15,Redwood Software Inc,ACH,1535.92,
+P00809,2026-11-24,Lakeside Office Products Inc,ACH,212.77,
+P00810,2026-11-15,Redwood Staffing Co,CHECK,547.08,50810
+P00811,2026-11-19,Prairie Software Co,CHECK,733.77,50811
+P00812,2026-11-13,Granite Logistics Co,ACH,1358.67,
+P00813,2026-11-20,Oakmont Consulting Group,ACH,418.26,
+P00814,2026-11-22,Granite Printing Corp,ACH,1808.5,
+P00815,2026-11-09,Granite Supply Inc,ACH,443.28,
+P00816,2026-11-19,Frontier Consulting Company,CHECK,2286.67,50816
+P00817,2026-11-26,Cardinal Software Co,ACH,2554.27,
+P00818,2026-11-14,Frontier Logistics Corp,CHECK,7392.1,50818
+P00819,2026-11-25,Silverline Electric Inc,CHECK,3580.47,50819
+P00820,2026-11-24,Acme Facilities LLC,ACH,1196.85,
+P00821,2026-11-14,Cardinal Consulting Inc,CHECK,3082.39,50821
+P00822,2026-11-12,Lakeside Consulting Inc,ACH,3816.57,
+P00823,2026-11-21,Summit Software Company,ACH,1095.58,
+P00824,2026-11-12,Beacon Consulting Corp,ACH,1541.89,
+P00825,2026-11-05,Redwood Office Products Group,ACH,532.0,
+P00826,2026-11-15,Redwood Software Inc,ACH,769.65,
+P00827,2026-11-18,Meridian Facilities LLC,ACH,4061.74,
+P00828,2026-11-16,Atlas Consulting Corp,CHECK,655.6,50828
+P00829,2026-11-09,Frontier Logistics LLC,ACH,2188.78,
+P00830,2026-11-02,Granite Logistics Co,CHECK,1978.26,50830
+P00831,2026-11-21,Redwood Consulting Corp,ACH,1152.78,
+P00832,2026-11-20,Beacon Janitorial Company,ACH,1858.36,
+P00833,2026-11-12,Blue Ridge Office Products Co,CHECK,2295.07,50833
+P00834,2026-11-24,Granite Consulting Corp,ACH,285.93,
+P00835,2026-11-16,Silverline Logistics Co,ACH,3201.69,
+P00836,2026-11-01,Atlas Electric Group,WIRE,136871.18,
+P00837,2026-11-17,Summit Printing Co,ACH,445.34,
+P00838,2026-11-25,Acme Staffing Inc,CHECK,734.63,50838
+P00839,2026-11-26,Acme Electric Group,CHECK,597.99,50839
+P00840,2026-11-09,Acme Facilities LLC,CHECK,1603.08,50840
+P00841,2026-11-08,Keystone Facilities LLC,ACH,525.01,
+P00842,2026-11-23,Blue Ridge Supply Inc,CHECK,336.59,50842
+P00843,2026-11-13,Liberty Logistics Group,ACH,1264.14,
+P00844,2026-11-25,Blue Ridge Janitorial Inc,ACH,902.89,
+P00845,2026-11-14,Pioneer Janitorial Group,ACH,13668.46,
+P00846,2026-11-23,Silverline Office Products Corp,ACH,543.04,
+P00847,2026-11-20,Atlas Software Inc,ACH,2383.78,
+P00848,2026-11-10,Atlas Electric Co,ACH,1307.67,
+P00849,2026-11-01,Atlas Software Group,ACH,2456.44,
+P00850,2026-11-08,Harbor Staffing Co,ACH,1020.81,
+P00851,2026-11-05,Redwood Software Inc,ACH,2266.6,
+P00852,2026-11-13,Silverline Software Corp,ACH,430.82,
+P00853,2026-11-06,Frontier Electric LLC,ACH,2477.98,
+P00854,2026-11-01,Oakmont Office Products Corp,ACH,4813.39,
+P00855,2026-11-18,Cardinal Staffing Co,ACH,1960.53,
+P00856,2026-11-04,Oakmont Office Products Co,ACH,847.67,
+P00857,2026-11-05,Redwood Office Products Group,ACH,2782.35,
+P00858,2026-11-21,Oakmont Consulting Group,CHECK,662.93,50858
+P00859,2026-11-12,Silverline Printing Company,ACH,3733.58,
+P00860,2026-11-11,Silverline Logistics Company,ACH,558.32,
+P00861,2026-11-19,Oakmont Consulting Group,ACH,1441.3,
+P00862,2026-11-01,Prairie Supply Co,ACH,1262.84,
+P00863,2026-11-16,Blue Ridge Supply Corp,CHECK,1235.62,50863
+P00864,2026-11-11,Evergreen Software LLC,ACH,621.1,
+P00865,2026-11-04,Acme Staffing Inc,ACH,2605.5,
+P00866,2026-11-24,Oakmont Electric Company,CHECK,777.1,50866
+P00867,2026-11-09,Atlas Staffing Group,ACH,577.8,
+P00868,2026-11-23,Blue Ridge Staffing Group,ACH,341.81,
+P00869,2026-11-23,Frontier Supply Co,ACH,5293.57,
+P00870,2026-11-14,Oakmont Office Products Corp,WIRE,123284.31,
+P00871,2026-11-13,Summit Printing Co,ACH,2191.48,
+P00872,2026-11-24,Cardinal Consulting Inc,ACH,1580.93,
+P00873,2026-11-13,Meridian Supply Inc,ACH,31736.88,
+P00874,2026-11-12,Cardinal Supply Co,ACH,307.85,
+P00875,2026-11-20,Keystone Consulting Corp,ACH,2858.47,
+P00876,2026-11-11,Summit Facilities Corp,ACH,596.26,
+P00877,2026-11-02,Harbor Office Products Company,WIRE,32420.36,
+P00878,2026-11-03,Oakmont Staffing Co,ACH,475.44,
+P00879,2026-11-11,Keystone Supply Company,CHECK,1142.65,50879
+P00880,2026-11-02,Blue Ridge Staffing Co,ACH,1391.6,
+P00881,2026-11-06,Prairie Office Products Inc,ACH,911.04,
+P00882,2026-11-14,Evergreen Printing LLC,ACH,3952.72,
+P00883,2026-11-17,Beacon Janitorial Company,ACH,3295.97,
+P00884,2026-11-08,Granite Consulting Corp,ACH,1276.22,
+P00885,2026-11-10,Liberty Electric Corp,ACH,331.6,
+P00886,2026-11-26,Blue Ridge Supply Corp,CHECK,602.21,50886
+P00887,2026-11-22,Silverline Janitorial Company,ACH,993.93,
+P00888,2026-11-09,Atlas Electric Co,ACH,596.25,
+P00889,2026-11-22,Silverline Electric Inc,CHECK,13889.94,50889
+P00890,2026-11-02,Prairie Supply Co,ACH,1437.84,
+P00891,2026-11-25,Blue Ridge Logistics Company,CHECK,791.29,50891
+P00892,2026-11-20,Redwood Consulting Corp,ACH,1584.91,
+P00893,2026-11-18,Blue Ridge Logistics Group,CHECK,648.65,50893
+P00894,2026-11-13,Granite Printing Corp,CHECK,3264.21,50894
+P00895,2026-11-23,Frontier Electric LLC,ACH,680.44,
+P00896,2026-11-20,Atlas Staffing Group,ACH,2933.02,
+P00897,2026-11-13,Prairie Software Co,WIRE,60595.71,
+P00898,2026-11-11,Meridian Software Co,ACH,940.82,
+P00899,2026-11-19,Pioneer Janitorial Group,ACH,1695.35,
+P00900,2026-11-09,Oakmont Staffing Co,ACH,858.68,
+P00901,2026-11-08,Blue Ridge Staffing Group,ACH,1556.84,
+P00902,2026-11-23,Liberty Electric Corp,ACH,2914.29,
+P00903,2026-11-24,Blue Ridge Supply Inc,ACH,3419.85,
+P00904,2026-11-02,Prairie Facilities Inc,ACH,2010.58,
+P00905,2026-11-16,Frontier Electric LLC,CHECK,7447.87,50905
+P00906,2026-11-24,Cardinal Software Inc,CHECK,285.8,50906
+P00907,2026-11-02,Oakmont Consulting Group,CHECK,5535.06,50907
+P00908,2026-11-27,Acme Software Corp,ACH,4428.98,
+P00909,2026-11-03,Acme Electric Corp,ACH,134.32,
+P00910,2026-11-19,Cardinal Staffing Co,CHECK,1975.71,50910
+P00911,2026-11-07,Evergreen Printing LLC,ACH,2920.05,
+P00912,2026-11-05,Keystone Facilities LLC,ACH,3071.02,
+P00913,2026-11-12,Harbor Electric Co,ACH,857.1,
+P00914,2026-11-09,Meridian Electric Corp,ACH,1085.39,
+P00915,2026-11-26,Liberty Electric Corp,ACH,5361.18,
+P00916,2026-11-18,Cardinal Software Co,ACH,4638.66,
+P00917,2026-11-18,Keystone Office Products Group,CHECK,906.77,50917
+P00918,2026-11-23,Acme Facilities LLC,ACH,2159.09,
+P00919,2026-11-23,Meridian Printing Group,CHECK,205.5,50919
+P00920,2026-11-11,Blue Ridge Supply Inc,ACH,3820.04,
+P00921,2026-11-26,Acme Software Corp,ACH,3403.56,
+P00922,2026-11-17,Blue Ridge Office Products Co,CHECK,10349.14,50922
+P00923,2026-11-24,Prairie Printing Corp,ACH,5555.99,
+P00924,2026-11-19,Harbor Facilities Co,ACH,542.6,
+P00925,2026-11-05,Blue Ridge Supply Co,ACH,2254.46,
+P00926,2026-11-12,Beacon Software Company,ACH,1590.06,
+P00927,2026-11-20,Acme Consulting Company,ACH,3434.16,
+P00928,2026-11-21,Blue Ridge Software Corp,ACH,719.35,
+P00929,2026-11-07,Keystone Facilities LLC,CHECK,1184.39,50929
+P00930,2026-11-13,Redwood Office Products Group,ACH,575.89,
+P00931,2026-11-15,Blue Ridge Janitorial LLC,ACH,3015.88,
+P00932,2026-11-21,Granite Staffing Inc,ACH,4246.33,
+P00933,2026-11-04,Silverline Software Corp,ACH,717.16,
+P00934,2026-11-14,Blue Ridge Facilities Group,CHECK,819.93,50934
+P00935,2026-11-12,Blue Ridge Staffing Co,ACH,5221.87,
+P00936,2026-11-10,Liberty Office Products LLC,ACH,1190.13,
+P00937,2026-11-24,Keystone Printing Co,ACH,1476.49,
+P00938,2026-11-04,Blue Ridge Consulting Co,CHECK,9211.49,50938
+P00939,2026-11-27,Blue Ridge Office Products Co,CHECK,1205.55,50939
+P00940,2026-11-24,Evergreen Software Inc,ACH,601.72,
+P00941,2026-11-11,Harbor Office Products Company,ACH,697.75,
+P00942,2026-11-18,Oakmont Office Products Corp,CHECK,1110.3,50942
+P00943,2026-11-20,Frontier Electric LLC,ACH,711.19,
+P00944,2026-11-27,Frontier Supply Co,ACH,3732.52,
+P00945,2026-11-07,Silverline Logistics Inc,ACH,1102.88,
+P00946,2026-11-17,Keystone Software Group,ACH,210.66,
+P00947,2026-11-12,Redwood Staffing Co,CHECK,1097.14,50947
+P00948,2026-11-23,Oakmont Office Products Corp,WIRE,116576.03,
+P00949,2026-11-16,Acme Software Corp,CHECK,127.57,50949
+P00950,2026-11-19,Oakmont Software Co,ACH,3361.35,
+P00951,2026-11-21,Frontier Facilities Corp,ACH,5097.96,
+P00952,2026-11-12,Keystone Facilities Group,ACH,2148.0,
+P00953,2026-11-10,Blue Ridge Staffing Co,CHECK,5613.25,50953
+P00954,2026-11-12,Keystone Facilities LLC,ACH,2649.97,
+P00955,2026-11-25,Beacon Janitorial Company,CHECK,3882.88,50955
+P00956,2026-11-23,Harbor Staffing Co,ACH,3403.58,
+P00957,2026-11-23,Liberty Facilities Group,ACH,1781.91,
+P00958,2026-11-07,Harbor Electric Co,WIRE,33536.28,
+P00959,2026-11-02,Acme Consulting Company,CHECK,402.09,50959
+P00960,2026-11-11,Prairie Printing Corp,CHECK,743.04,50960
+P00961,2026-11-11,Frontier Consulting Company,ACH,1569.3,
+P00962,2026-11-19,Meridian Printing Group,ACH,1403.83,
+P00963,2026-11-25,Beacon Software LLC,CHECK,6612.65,50963
+P00964,2026-11-11,Blue Ridge Facilities Group,CHECK,1299.49,50964
+P00965,2026-11-23,Harbor Office Products Company,ACH,324.53,
+P00966,2026-11-14,Frontier Logistics LLC,CHECK,910.51,50966
+P00967,2026-11-26,Silverline Janitorial Company,CHECK,1651.29,50967
+P00968,2026-11-04,Redwood Consulting Corp,CHECK,9135.18,50968
+P00969,2026-11-02,Granite Consulting Co,ACH,1979.27,
+P00970,2026-11-24,Meridian Staffing Group,ACH,642.32,
+P00971,2026-11-12,Acme Electric Corp,ACH,578.46,
+P00972,2026-11-27,Beacon Facilities LLC,ACH,6934.85,
+P00973,2026-11-11,Redwood Office Products Group,CHECK,185.94,50973
+P00974,2026-11-09,Blue Ridge Printing LLC,ACH,372.35,
+P00975,2026-11-01,Atlas Software Inc,ACH,1503.31,
+P00976,2026-11-19,Keystone Facilities LLC,ACH,974.59,
+P00977,2026-11-04,Meridian Electric Corp,CHECK,1890.25,50977
+P00978,2026-11-20,Atlas Electric Group,ACH,4541.16,
+P00979,2026-11-11,Beacon Consulting Corp,ACH,1017.65,
+P00980,2026-11-15,Granite Supply Inc,ACH,995.78,
+P00981,2026-11-20,Silverline Janitorial Inc,ACH,387.7,
+P00982,2026-11-19,Harbor Staffing Co,ACH,552.2,
+P00983,2026-11-20,Cardinal Staffing Co,CHECK,2555.79,50983
+P00984,2026-11-27,Harbor Printing LLC,ACH,13872.85,
+P00985,2026-11-03,Cardinal Printing Company,ACH,605.14,
+P00986,2026-11-12,Prairie Printing Corp,ACH,552.47,
+P00987,2026-11-01,Prairie Consulting Co,ACH,1142.99,
+P00988,2026-11-03,Frontier Logistics Corp,CHECK,932.44,50988
+P00989,2026-11-06,Beacon Janitorial Company,ACH,1736.85,
+P00990,2026-11-22,Pioneer Facilities Corp,ACH,1876.17,
+P00991,2026-11-11,Granite Staffing Inc,CHECK,6949.58,50991
+P00992,2026-11-12,Cardinal Consulting Inc,ACH,9135.69,
+P00993,2026-11-27,Lakeside Office Products Inc,ACH,2148.78,
+P00994,2026-11-18,Blue Ridge Staffing Co,CHECK,8359.72,50994
+P00995,2026-11-03,Frontier Electric LLC,CHECK,1882.87,50995
+P00996,2026-11-13,Blue Ridge Supply Corp,ACH,864.87,
+P00997,2026-11-11,Summit Office Products Inc,ACH,2154.42,
+P00998,2026-11-26,Oakmont Staffing Co,CHECK,149.14,50998
+P00999,2026-11-17,Northstar Consulting Corp,CHECK,6940.89,50999
+P01000,2026-11-21,Redwood Software Inc,ACH,1767.74,
+P01001,2026-11-13,Evergreen Office Products Inc,ACH,367.06,
+P01002,2026-11-24,Oakmont Office Products Corp,ACH,937.47,
+P01003,2026-11-03,Redwood Facilities Corp,ACH,1039.99,
+P01004,2026-11-18,Beacon Consulting Corp,ACH,1749.6,
+P01005,2026-11-02,Blue Ridge Facilities Group,CHECK,1265.15,51005
+P01006,2026-11-27,Atlas Electric Group,ACH,1255.23,
+P01007,2026-11-17,Meridian Facilities LLC,CHECK,367.9,51007
+P01008,2026-11-18,Redwood Staffing Co,CHECK,518.73,51008
+P01009,2026-11-01,Granite Printing Corp,CHECK,4108.22,51009
+P01010,2026-11-27,Cardinal Supply Co,ACH,2946.81,
+P01011,2026-11-16,Keystone Facilities Group,ACH,659.85,
+P01012,2026-11-23,Silverline Logistics Co,ACH,2217.02,
+P01013,2026-11-20,Blue Ridge Supply Inc,ACH,121.34,
+P01014,2026-11-18,Frontier Electric LLC,CHECK,467.74,51014
+P01015,2026-11-09,Acme Electric Corp,ACH,4020.42,
+P01016,2026-11-09,Frontier Logistics LLC,ACH,9018.55,
+P01017,2026-11-22,Liberty Electric Co,ACH,3200.57,
+P01018,2026-11-04,Liberty Office Products LLC,ACH,1273.33,
+P01019,2026-11-06,Atlas Consulting Corp,ACH,4433.89,
+P01020,2026-11-23,Blue Ridge Printing LLC,ACH,3501.15,
+P01021,2026-11-25,Redwood Software Inc,CHECK,2777.54,51021
+P01022,2026-11-07,Northstar Office Products LLC,ACH,1249.99,
+P01023,2026-11-21,Silverline Software Corp,CHECK,1517.43,51023
+P01024,2026-11-23,Granite Logistics Co,ACH,1327.57,
+P01025,2026-11-09,Blue Ridge Staffing LLC,ACH,625.54,
+P01026,2026-11-01,Summit Printing Co,CHECK,5310.73,51026
+P01027,2026-11-22,Granite Consulting Co,CHECK,1134.64,51027
+P01028,2026-11-14,Redwood Software Inc,CHECK,2993.74,51028
+P01029,2026-11-04,Summit Printing Co,CHECK,2081.09,51029
+P01030,2026-11-01,Lakeside Office Products Inc,ACH,1443.95,
+P01031,2026-11-14,Cardinal Logistics Co,ACH,2473.01,
+P01032,2026-11-15,Atlas Staffing Co,ACH,1459.6,
+P01033,2026-11-16,Silverline Office Products Corp,CHECK,278.39,51033
+P01034,2026-11-14,Liberty Office Products LLC,ACH,12802.78,
+P01035,2026-11-15,Acme Facilities LLC,ACH,8341.85,
+P01036,2026-11-16,Granite Consulting Co,ACH,4664.88,
+P01037,2026-11-20,Keystone Facilities LLC,ACH,76.2,
+P01038,2026-11-21,Liberty Facilities Group,ACH,3246.16,
+P01039,2026-11-21,Atlas Electric Group,ACH,1239.06,
+P01040,2026-11-08,Atlas Staffing Co,ACH,3262.06,
+P01041,2026-11-27,Northstar Software Company,ACH,5168.01,
+P01042,2026-11-27,Cardinal Software Inc,ACH,5106.46,
+P01043,2026-11-13,Frontier Consulting Company,ACH,2774.02,
+P01044,2026-11-24,Evergreen Printing LLC,ACH,456.42,
+P01045,2026-11-17,Granite Staffing Company,ACH,2418.54,
+P01046,2026-11-25,Keystone Facilities Group,ACH,3211.54,
+P01047,2026-11-06,Redwood Staffing Co,ACH,5384.36,
+P01048,2026-11-23,Keystone Office Products Group,ACH,1166.74,
+P01049,2026-11-27,Silverline Staffing Company,CHECK,612.24,51049
+P01050,2026-11-24,Granite Staffing Company,ACH,516.32,
+P01051,2026-11-05,Frontier Logistics Corp,WIRE,66263.87,
+P01052,2026-11-16,Atlas Software Inc,CHECK,2487.21,51052
+P01053,2026-11-20,Lakeside Consulting Inc,ACH,1768.98,
+P01054,2026-11-02,Meridian Software Co,ACH,4227.81,
+P01055,2026-11-17,Oakmont Office Products Corp,ACH,542.07,
+P01056,2026-11-18,Keystone Printing Co,CHECK,968.73,51056
+P01057,2026-11-27,Meridian Electric Corp,ACH,2729.01,
+P01058,2026-11-06,Acme Printing Inc,CHECK,150.34,51058
+P01059,2026-11-18,Keystone Consulting Corp,ACH,6728.03,
+P01060,2026-11-16,Atlas Logistics Co,WIRE,72458.44,
+P01061,2026-11-22,Prairie Supply Co,CHECK,1200.14,51061
+P01062,2026-11-20,Frontier Printing Company,CHECK,1074.34,51062
+P01063,2026-11-24,Cardinal Printing Co,ACH,6311.12,
+P01064,2026-11-20,Summit Office Products Inc,ACH,828.22,
+P01065,2026-11-01,Atlas Software Group,ACH,1045.07,
+P01066,2026-11-27,Cardinal Office Products Co,ACH,490.15,
+P01067,2026-11-01,Summit Printing Co,ACH,384.87,
+P01068,2026-11-09,Frontier Supply Co,ACH,2971.75,
+P01069,2026-11-20,Liberty Electric Corp,CHECK,1043.54,51069
+P01070,2026-11-04,Meridian Consulting LLC,CHECK,774.45,51070
+P01071,2026-11-27,Blue Ridge Janitorial Inc,ACH,2410.72,
+P01072,2026-11-10,Beacon Software LLC,ACH,701.89,
+P01073,2026-11-15,Meridian Consulting LLC,ACH,3588.05,
+P01074,2026-11-22,Keystone Office Products Group,CHECK,3892.49,51074
+P01075,2026-11-09,Redwood Office Products Group,ACH,304.79,
+P01076,2026-11-07,Frontier Facilities Corp,ACH,370.84,
+P01077,2026-11-15,Redwood Office Products Group,CHECK,1017.59,51077
+P01078,2026-11-23,Liberty Electric Co,ACH,984.95,
+P01079,2026-11-05,Blue Ridge Software Corp,ACH,2196.31,
+P01080,2026-11-04,Silverline Staffing Company,CHECK,7835.93,51080
+P01081,2026-11-20,Pioneer Software Co,ACH,1336.24,
+P01082,2026-11-15,Evergreen Office Products Inc,ACH,1057.73,
+P01083,2026-11-02,Silverline Janitorial Company,CHECK,1560.57,51083
+P01084,2026-11-15,Redwood Software Inc,ACH,1185.09,
+P01085,2026-11-19,Pioneer Facilities Company,ACH,3315.71,
+P01086,2026-11-07,Frontier Consulting Company,ACH,3776.72,
+P01087,2026-11-02,Oakmont Supply Corp,ACH,7506.72,
+P01088,2026-11-21,Acme Consulting Company,ACH,1041.3,
+P01089,2026-11-03,Northstar Software Company,CHECK,1321.0,51089
+P01090,2026-11-20,Blue Ridge Staffing LLC,ACH,312.26,
+P01091,2026-11-22,Acme Electric Corp,ACH,75.37,
+P01092,2026-11-23,Silverline Consulting Group,ACH,1254.09,
+P01093,2026-11-08,Summit Facilities Corp,ACH,333.26,
+P01094,2026-11-05,Redwood Staffing Co,ACH,3778.01,
+P01095,2026-11-13,Silverline Software Corp,CHECK,1112.77,51095
+P01096,2026-11-05,Redwood Software Inc,CHECK,710.22,51096
+P01097,2026-11-04,Frontier Electric LLC,CHECK,2958.14,51097
+P01098,2026-11-09,Prairie Facilities Inc,ACH,3510.89,
+P01099,2026-11-09,Prairie Office Products Group,CHECK,2947.58,51099
+P01100,2026-11-05,Redwood Software Inc,CHECK,2988.43,51100
+P01101,2026-11-17,Pioneer Janitorial Corp,ACH,810.93,
+P01102,2026-11-15,Acme Software Corp,ACH,440.11,
+P01103,2026-11-09,Granite Supply Inc,WIRE,100191.61,
+P01104,2026-11-17,Evergreen Software Inc,ACH,1256.49,
+P01105,2026-11-10,Granite Logistics Co,ACH,568.12,
+P01106,2026-11-03,Harbor Facilities Co,ACH,1114.81,
+P01107,2026-11-09,Beacon Software Company,CHECK,10514.87,51107
+P01108,2026-11-23,Atlas Staffing Group,ACH,3791.43,
+P01109,2026-11-22,Keystone Software Group,ACH,5522.68,
+P01110,2026-11-18,Prairie Facilities Inc,ACH,7072.69,
+P01111,2026-11-23,Harbor Staffing Co,ACH,1043.31,
+P01112,2026-11-04,Frontier Logistics Corp,ACH,9949.42,
+P01113,2026-11-01,Pioneer Printing Group,ACH,1901.75,
+P01114,2026-11-19,Frontier Printing Company,CHECK,967.48,51114
+P01115,2026-11-18,Pioneer Janitorial Corp,ACH,3297.68,
+P01116,2026-11-24,Atlas Staffing Group,ACH,2671.14,
+P01117,2026-11-13,Granite Printing Corp,ACH,2216.88,
+P01118,2026-11-06,Keystone Consulting Corp,ACH,646.67,
+P01119,2026-11-23,Cardinal Software Inc,CHECK,1350.35,51119
+P01120,2026-11-06,Blue Ridge Software Corp,ACH,171.72,
+P01121,2026-11-27,Silverline Electric Inc,WIRE,110036.24,
+P01122,2026-11-21,Atlas Staffing Co,CHECK,533.92,51122
+P01123,2026-11-11,Cardinal Software Co,ACH,321.46,
+P01124,2026-11-08,Blue Ridge Facilities Group,CHECK,362.95,51124
+P01125,2026-11-02,Meridian Printing Group,ACH,2039.14,
+P01126,2026-11-02,Beacon Janitorial Company,CHECK,1157.47,51126
+P01127,2026-11-14,Granite Consulting Co,ACH,1548.15,
+P01128,2026-11-23,Prairie Office Products Inc,ACH,1717.98,
+P01129,2026-11-23,Atlas Electric Co,CHECK,533.54,51129
+P01130,2026-11-15,Silverline Staffing Company,ACH,220.92,
+P01131,2026-11-15,Keystone Supply Company,ACH,769.6,
+P01132,2026-11-21,Prairie Staffing Corp,ACH,1241.85,
+P01133,2026-11-27,Northstar Software Company,CHECK,3511.03,51133
+P01134,2026-11-10,Cardinal Software Group,WIRE,169384.74,
+P01135,2026-11-10,Pioneer Printing Group,ACH,6153.79,
+P01136,2026-11-03,Cardinal Software Inc,ACH,360.21,
+P01137,2026-11-10,Silverline Logistics Co,ACH,3142.68,
+P01138,2026-11-14,Blue Ridge Staffing LLC,ACH,486.95,
+P01139,2026-11-10,Prairie Facilities Inc,ACH,257.65,
+P01140,2026-11-07,Prairie Office Products Inc,ACH,475.89,
+P01141,2026-11-15,Blue Ridge Janitorial LLC,CHECK,635.23,51141
+P01142,2026-11-23,Silverline Logistics Inc,ACH,5219.1,
+P01143,2026-11-07,Keystone Supply Company,CHECK,142.85,51143
+P01144,2026-11-12,Summit Facilities Group,ACH,830.03,
+P01145,2026-11-22,Granite Staffing Company,ACH,3008.95,
+P01146,2026-11-09,Meridian Supply Inc,ACH,435.72,
+P01147,2026-11-06,Acme Printing Inc,ACH,1179.89,
+P01148,2026-11-01,Silverline Logistics Company,ACH,1231.54,
+P01149,2026-11-14,Cardinal Staffing Co,CHECK,590.56,51149
+P01150,2026-11-22,Prairie Printing Corp,ACH,5291.46,
+P01151,2026-11-22,Cardinal Office Products Co,CHECK,473.2,51151
+P01152,2026-11-26,Silverline Janitorial Co,ACH,338.49,
+P01153,2026-11-19,Granite Printing Inc,CHECK,1228.71,51153
+P01154,2026-11-22,Pioneer Printing Group,ACH,321.28,
+P01155,2026-11-08,Pioneer Printing Group,CHECK,1167.3,51155
+P01156,2026-11-14,Oakmont Office Products Co,ACH,1364.63,
+P01157,2026-11-09,Atlas Consulting Corp,ACH,7428.9,
+P01158,2026-11-27,Atlas Software Group,ACH,4362.21,
+P01159,2026-11-20,Cardinal Logistics Co,CHECK,2607.37,51159
+P01160,2026-11-24,Atlas Electric Group,ACH,4645.54,
+P01161,2026-11-23,Northstar Office Products LLC,ACH,1004.18,
+P01162,2026-11-19,Evergreen Office Products Inc,ACH,1629.95,
+P01163,2026-11-26,Blue Ridge Office Products Co,ACH,527.3,
+P01164,2026-11-10,Keystone Consulting Corp,ACH,8671.51,
+P01165,2026-11-20,Oakmont Supply Corp,CHECK,10566.94,51165
+P01166,2026-11-01,Beacon Software Company,ACH,1055.45,
+P01167,2026-11-23,Northstar Consulting Corp,ACH,3568.77,
+P01168,2026-11-12,Keystone Printing Co,CHECK,561.34,51168
+P01169,2026-11-23,Pioneer Janitorial Corp,ACH,3486.31,
+P01170,2026-11-27,Meridian Software Co,ACH,571.0,
+P01171,2026-11-25,Frontier Electric LLC,ACH,2060.13,
+P01172,2026-11-26,Keystone Office Products Group,CHECK,6153.67,51172
+P01173,2026-11-09,Blue Ridge Printing LLC,CHECK,6706.42,51173
+P01174,2026-11-27,Meridian Supply Inc,ACH,1907.4,
+P01175,2026-11-22,Atlas Electric Co,ACH,2327.69,
+P01176,2026-11-24,Meridian Software Company,ACH,1755.31,
+P01177,2026-11-25,Meridian Software Company,ACH,1577.77,
+P01178,2026-11-16,Acme Software Corp,ACH,2244.35,
+P01179,2026-11-13,Blue Ridge Staffing Group,CHECK,1545.81,51179
+P01180,2026-11-15,Frontier Supply Co,CHECK,1834.53,51180
+P01181,2026-11-13,Cardinal Office Products Co,CHECK,3015.92,51181
+P01182,2026-11-08,Granite Staffing Company,CHECK,2465.74,51182
+P01183,2026-11-18,Silverline Janitorial Company,ACH,436.33,
+P01184,2026-11-16,Silverline Logistics Company,ACH,952.89,
+P01185,2026-11-08,Cardinal Software Inc,CHECK,1843.65,51185
+P01186,2026-11-19,Meridian Consulting LLC,ACH,1039.46,
+P01187,2026-11-20,Cardinal Supply Co,CHECK,1879.43,51187
+P01188,2026-11-07,Harbor Electric Co,CHECK,2409.02,51188
+P01189,2026-11-01,Silverline Staffing Company,ACH,1834.71,
+P01190,2026-11-06,Blue Ridge Supply Co,ACH,3529.94,
+P01191,2026-11-14,Cardinal Printing Company,ACH,953.7,
+P01192,2026-11-13,Frontier Electric LLC,CHECK,653.73,51192
+P01193,2026-11-18,Keystone Facilities Group,ACH,423.2,
+P01194,2026-11-10,Redwood Staffing Co,CHECK,4766.52,51194
+P01195,2026-11-24,Atlas Consulting Corp,ACH,363.81,
+P01196,2026-11-19,Prairie Software Inc,ACH,900.64,
+P01197,2026-11-20,Atlas Electric Co,ACH,1005.98,
+P01198,2026-11-18,Pioneer Janitorial Corp,ACH,1458.99,
+P01199,2026-11-19,Evergreen Consulting Corp,WIRE,86581.14,
+P01200,2026-11-16,Silverline Staffing Company,WIRE,99657.71,

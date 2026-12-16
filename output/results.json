@@ -1,0 +1,30 @@
+{
+  "time_model": {
+    "manual_steps": {
+      "Export and format both files": 30,
+      "Tick off 1,114 bank lines": 111.4,
+      "Investigate 139 fees, batches and unmatched items": 278,
+      "Write up and review": 45
+    },
+    "automated_steps": {
+      "Run the script (both files in, workbook out)": 0.0238469781000011,
+      "Review 68 true exceptions": 68,
+      "Spot-check matches and sign off": 30
+    },
+    "before_hours": 7.739999999999999,
+    "after_hours": 1.6337307829683332,
+    "hours_saved_per_run": 6.106269217031667,
+    "hours_saved_per_year": 73.27523060438,
+    "reduction": 0.7889236714511197
+  },
+  "accuracy": {
+    "true_matches": 1105,
+    "found": 1105,
+    "correct": 1105,
+    "wrong": 0,
+    "match_precision": 1.0,
+    "match_recall": 1.0,
+    "outstanding_correct": true,
+    "unrecorded_correct": true
+  }
+}

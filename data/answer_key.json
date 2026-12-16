@@ -1,0 +1,10459 @@
+[
+ {
+  "bank_ids": [
+   "B00001"
+  ],
+  "payment_ids": [
+   "P00002",
+   "P00053",
+   "P00285"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00002"
+  ],
+  "payment_ids": [
+   "P00005",
+   "P00143"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00003"
+  ],
+  "payment_ids": [
+   "P00015",
+   "P00092"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00004"
+  ],
+  "payment_ids": [
+   "P00024",
+   "P00097"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00005"
+  ],
+  "payment_ids": [
+   "P00049",
+   "P00142",
+   "P00272"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00006"
+  ],
+  "payment_ids": [
+   "P00060",
+   "P00571",
+   "P00779"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00007"
+  ],
+  "payment_ids": [
+   "P00061",
+   "P00363"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00008"
+  ],
+  "payment_ids": [
+   "P00065",
+   "P00158",
+   "P00278"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00009"
+  ],
+  "payment_ids": [
+   "P00091",
+   "P00359",
+   "P00404"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00010"
+  ],
+  "payment_ids": [
+   "P00095",
+   "P00113"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00011"
+  ],
+  "payment_ids": [
+   "P00099",
+   "P00315"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00012"
+  ],
+  "payment_ids": [
+   "P00100",
+   "P00524"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00013"
+  ],
+  "payment_ids": [
+   "P00104",
+   "P00198"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00014"
+  ],
+  "payment_ids": [
+   "P00105",
+   "P00292"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00015"
+  ],
+  "payment_ids": [
+   "P00107",
+   "P00136",
+   "P00231"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00016"
+  ],
+  "payment_ids": [
+   "P00126",
+   "P00405"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00017"
+  ],
+  "payment_ids": [
+   "P00127",
+   "P00719"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00018"
+  ],
+  "payment_ids": [
+   "P00147",
+   "P00463"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00019"
+  ],
+  "payment_ids": [
+   "P00164",
+   "P00333"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00020"
+  ],
+  "payment_ids": [
+   "P00165",
+   "P00241"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00021"
+  ],
+  "payment_ids": [
+   "P00211",
+   "P00282",
+   "P00453"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00022"
+  ],
+  "payment_ids": [
+   "P00212",
+   "P00808",
+   "P00826"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00023"
+  ],
+  "payment_ids": [
+   "P00218",
+   "P00813"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00024"
+  ],
+  "payment_ids": [
+   "P00237",
+   "P00461",
+   "P00539"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00025"
+  ],
+  "payment_ids": [
+   "P00243",
+   "P00472"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00026"
+  ],
+  "payment_ids": [
+   "P00296",
+   "P00608",
+   "P00780"
+  ],
+  "type": "batch"
+ },
+ {
+  "bank_ids": [
+   "B00027"
+  ],
+  "payment_ids": [
+   "P00001"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00028"
+  ],
+  "payment_ids": [
+   "P00003"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00029"
+  ],
+  "payment_ids": [
+   "P00004"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00030"
+  ],
+  "payment_ids": [
+   "P00006"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00031"
+  ],
+  "payment_ids": [
+   "P00007"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00032"
+  ],
+  "payment_ids": [
+   "P00008"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00033"
+  ],
+  "payment_ids": [
+   "P00009"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00034"
+  ],
+  "payment_ids": [
+   "P00010"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00035"
+  ],
+  "payment_ids": [
+   "P00011"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00036"
+  ],
+  "payment_ids": [
+   "P00012"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00037"
+  ],
+  "payment_ids": [
+   "P00013"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00038"
+  ],
+  "payment_ids": [
+   "P00014"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00039"
+  ],
+  "payment_ids": [
+   "P00016"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00040"
+  ],
+  "payment_ids": [
+   "P00017"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00041"
+  ],
+  "payment_ids": [
+   "P00018"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00042"
+  ],
+  "payment_ids": [
+   "P00019"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00043"
+  ],
+  "payment_ids": [
+   "P00020"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00044"
+  ],
+  "payment_ids": [
+   "P00021"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00022"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00045"
+  ],
+  "payment_ids": [
+   "P00023"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00046"
+  ],
+  "payment_ids": [
+   "P00025"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00047"
+  ],
+  "payment_ids": [
+   "P00026"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00048"
+  ],
+  "payment_ids": [
+   "P00027"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00049"
+  ],
+  "payment_ids": [
+   "P00028"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00050"
+  ],
+  "payment_ids": [
+   "P00029"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00051"
+  ],
+  "payment_ids": [
+   "P00030"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00052"
+  ],
+  "payment_ids": [
+   "P00031"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00053"
+  ],
+  "payment_ids": [
+   "P00032"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00054"
+  ],
+  "payment_ids": [
+   "P00033"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00055"
+  ],
+  "payment_ids": [
+   "P00034"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00056"
+  ],
+  "payment_ids": [
+   "P00035"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00057"
+  ],
+  "payment_ids": [
+   "P00036"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00058"
+  ],
+  "payment_ids": [
+   "P00037"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00059"
+  ],
+  "payment_ids": [
+   "P00038"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00060"
+  ],
+  "payment_ids": [
+   "P00039"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00061"
+  ],
+  "payment_ids": [
+   "P00040"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00062"
+  ],
+  "payment_ids": [
+   "P00041"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00063"
+  ],
+  "payment_ids": [
+   "P00042"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00064"
+  ],
+  "payment_ids": [
+   "P00043"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00065"
+  ],
+  "payment_ids": [
+   "P00044"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00066"
+  ],
+  "payment_ids": [
+   "P00045"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00067"
+  ],
+  "payment_ids": [
+   "P00046"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00068"
+  ],
+  "payment_ids": [
+   "P00047"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00069"
+  ],
+  "payment_ids": [
+   "P00048"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00070"
+  ],
+  "payment_ids": [
+   "P00050"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00071"
+  ],
+  "payment_ids": [
+   "P00051"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00072"
+  ],
+  "payment_ids": [
+   "P00052"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00073"
+  ],
+  "payment_ids": [
+   "P00054"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00074"
+  ],
+  "payment_ids": [
+   "P00055"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00075"
+  ],
+  "payment_ids": [
+   "P00056"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00076"
+  ],
+  "payment_ids": [
+   "P00057"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00077"
+  ],
+  "payment_ids": [
+   "P00058"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00078"
+  ],
+  "payment_ids": [
+   "P00059"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00079"
+  ],
+  "payment_ids": [
+   "P00062"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00080"
+  ],
+  "payment_ids": [
+   "P00063"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00081"
+  ],
+  "payment_ids": [
+   "P00064"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00082"
+  ],
+  "payment_ids": [
+   "P00066"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00083"
+  ],
+  "payment_ids": [
+   "P00067"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00084"
+  ],
+  "payment_ids": [
+   "P00068"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00085"
+  ],
+  "payment_ids": [
+   "P00069"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00086"
+  ],
+  "payment_ids": [
+   "P00070"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00087"
+  ],
+  "payment_ids": [
+   "P00071"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00088"
+  ],
+  "payment_ids": [
+   "P00072"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00073"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00074"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00089"
+  ],
+  "payment_ids": [
+   "P00075"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00090"
+  ],
+  "payment_ids": [
+   "P00076"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00091"
+  ],
+  "payment_ids": [
+   "P00077"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00092"
+  ],
+  "payment_ids": [
+   "P00078"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00093"
+  ],
+  "payment_ids": [
+   "P00079"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00094"
+  ],
+  "payment_ids": [
+   "P00080"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00095"
+  ],
+  "payment_ids": [
+   "P00081"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00096"
+  ],
+  "payment_ids": [
+   "P00082"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00083"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00097"
+  ],
+  "payment_ids": [
+   "P00084"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00098"
+  ],
+  "payment_ids": [
+   "P00085"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00099"
+  ],
+  "payment_ids": [
+   "P00086"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00100"
+  ],
+  "payment_ids": [
+   "P00087"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00101"
+  ],
+  "payment_ids": [
+   "P00088"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00102"
+  ],
+  "payment_ids": [
+   "P00089"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00103"
+  ],
+  "payment_ids": [
+   "P00090"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00104"
+  ],
+  "payment_ids": [
+   "P00093"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00105"
+  ],
+  "payment_ids": [
+   "P00094"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00106"
+  ],
+  "payment_ids": [
+   "P00096"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00107"
+  ],
+  "payment_ids": [
+   "P00098"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00108"
+  ],
+  "payment_ids": [
+   "P00101"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00109"
+  ],
+  "payment_ids": [
+   "P00102"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00110"
+  ],
+  "payment_ids": [
+   "P00103"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00111"
+  ],
+  "payment_ids": [
+   "P00106"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00112"
+  ],
+  "payment_ids": [
+   "P00108"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00113"
+  ],
+  "payment_ids": [
+   "P00109"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00114"
+  ],
+  "payment_ids": [
+   "P00110"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00115"
+  ],
+  "payment_ids": [
+   "P00111"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00116"
+  ],
+  "payment_ids": [
+   "P00112"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00117"
+  ],
+  "payment_ids": [
+   "P00114"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00118"
+  ],
+  "payment_ids": [
+   "P00115"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00119"
+  ],
+  "payment_ids": [
+   "P00116"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00120"
+  ],
+  "payment_ids": [
+   "P00117"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00121"
+  ],
+  "payment_ids": [
+   "P00118"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00122"
+  ],
+  "payment_ids": [
+   "P00119"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00123"
+  ],
+  "payment_ids": [
+   "P00120"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00124"
+  ],
+  "payment_ids": [
+   "P00121"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00125"
+  ],
+  "payment_ids": [
+   "P00122"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00126"
+  ],
+  "payment_ids": [
+   "P00123"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00127"
+  ],
+  "payment_ids": [
+   "P00124"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00128"
+  ],
+  "payment_ids": [
+   "P00125"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00129"
+  ],
+  "payment_ids": [
+   "P00128"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00130"
+  ],
+  "payment_ids": [
+   "P00129"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00131"
+  ],
+  "payment_ids": [
+   "P00130"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00132"
+  ],
+  "payment_ids": [
+   "P00131"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00133"
+  ],
+  "payment_ids": [
+   "P00132"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00134"
+  ],
+  "payment_ids": [
+   "P00133"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00135"
+  ],
+  "payment_ids": [
+   "P00134"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00136"
+  ],
+  "payment_ids": [
+   "P00135"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00137"
+  ],
+  "payment_ids": [
+   "P00137"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00138"
+  ],
+  "payment_ids": [
+   "P00138"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00139"
+  ],
+  "payment_ids": [
+   "P00139"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00140"
+  ],
+  "payment_ids": [
+   "P00140"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00141"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00141"
+  ],
+  "payment_ids": [
+   "P00144"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00142"
+  ],
+  "payment_ids": [
+   "P00145"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00143"
+  ],
+  "payment_ids": [
+   "P00146"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00144"
+  ],
+  "payment_ids": [
+   "P00148"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00145"
+  ],
+  "payment_ids": [
+   "P00149"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00146"
+  ],
+  "payment_ids": [
+   "P00150"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00147"
+  ],
+  "payment_ids": [
+   "P00151"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00148"
+  ],
+  "payment_ids": [
+   "P00152"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00149"
+  ],
+  "payment_ids": [
+   "P00153"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00150"
+  ],
+  "payment_ids": [
+   "P00154"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00151"
+  ],
+  "payment_ids": [
+   "P00155"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00152"
+  ],
+  "payment_ids": [
+   "P00156"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00153"
+  ],
+  "payment_ids": [
+   "P00157"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00154"
+  ],
+  "payment_ids": [
+   "P00159"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00155"
+  ],
+  "payment_ids": [
+   "P00160"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00156"
+  ],
+  "payment_ids": [
+   "P00161"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00157"
+  ],
+  "payment_ids": [
+   "P00162"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00158"
+  ],
+  "payment_ids": [
+   "P00163"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00159"
+  ],
+  "payment_ids": [
+   "P00166"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00160"
+  ],
+  "payment_ids": [
+   "P00167"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00161"
+  ],
+  "payment_ids": [
+   "P00168"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00162"
+  ],
+  "payment_ids": [
+   "P00169"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00163"
+  ],
+  "payment_ids": [
+   "P00170"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00164"
+  ],
+  "payment_ids": [
+   "P00171"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00165"
+  ],
+  "payment_ids": [
+   "P00172"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00166"
+  ],
+  "payment_ids": [
+   "P00173"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00167"
+  ],
+  "payment_ids": [
+   "P00174"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00168"
+  ],
+  "payment_ids": [
+   "P00175"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00169"
+  ],
+  "payment_ids": [
+   "P00176"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00170"
+  ],
+  "payment_ids": [
+   "P00177"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00178"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00171"
+  ],
+  "payment_ids": [
+   "P00179"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00172"
+  ],
+  "payment_ids": [
+   "P00180"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00173"
+  ],
+  "payment_ids": [
+   "P00181"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00174"
+  ],
+  "payment_ids": [
+   "P00182"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00175"
+  ],
+  "payment_ids": [
+   "P00183"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00176"
+  ],
+  "payment_ids": [
+   "P00184"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00177"
+  ],
+  "payment_ids": [
+   "P00185"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00178"
+  ],
+  "payment_ids": [
+   "P00186"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00179"
+  ],
+  "payment_ids": [
+   "P00187"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00180"
+  ],
+  "payment_ids": [
+   "P00188"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00181"
+  ],
+  "payment_ids": [
+   "P00189"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00182"
+  ],
+  "payment_ids": [
+   "P00190"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00183"
+  ],
+  "payment_ids": [
+   "P00191"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00184"
+  ],
+  "payment_ids": [
+   "P00192"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00185"
+  ],
+  "payment_ids": [
+   "P00193"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00186"
+  ],
+  "payment_ids": [
+   "P00194"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00187"
+  ],
+  "payment_ids": [
+   "P00195"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00188"
+  ],
+  "payment_ids": [
+   "P00196"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00189"
+  ],
+  "payment_ids": [
+   "P00197"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00190"
+  ],
+  "payment_ids": [
+   "P00199"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00191"
+  ],
+  "payment_ids": [
+   "P00200"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00192"
+  ],
+  "payment_ids": [
+   "P00201"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00193"
+  ],
+  "payment_ids": [
+   "P00202"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00194"
+  ],
+  "payment_ids": [
+   "P00203"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00195"
+  ],
+  "payment_ids": [
+   "P00204"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00196"
+  ],
+  "payment_ids": [
+   "P00205"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00197"
+  ],
+  "payment_ids": [
+   "P00206"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00198"
+  ],
+  "payment_ids": [
+   "P00207"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00199"
+  ],
+  "payment_ids": [
+   "P00208"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00200"
+  ],
+  "payment_ids": [
+   "P00209"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00201"
+  ],
+  "payment_ids": [
+   "P00210"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00202"
+  ],
+  "payment_ids": [
+   "P00213"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00203"
+  ],
+  "payment_ids": [
+   "P00214"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00204"
+  ],
+  "payment_ids": [
+   "P00215"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00205"
+  ],
+  "payment_ids": [
+   "P00216"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00206"
+  ],
+  "payment_ids": [
+   "P00217"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00207"
+  ],
+  "payment_ids": [
+   "P00219"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00208"
+  ],
+  "payment_ids": [
+   "P00220"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00209"
+  ],
+  "payment_ids": [
+   "P00221"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00210"
+  ],
+  "payment_ids": [
+   "P00222"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00211"
+  ],
+  "payment_ids": [
+   "P00223"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00212"
+  ],
+  "payment_ids": [
+   "P00224"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00213"
+  ],
+  "payment_ids": [
+   "P00225"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00214"
+  ],
+  "payment_ids": [
+   "P00226"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00227"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00215"
+  ],
+  "payment_ids": [
+   "P00228"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00216"
+  ],
+  "payment_ids": [
+   "P00229"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00217"
+  ],
+  "payment_ids": [
+   "P00230"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00218"
+  ],
+  "payment_ids": [
+   "P00232"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00219"
+  ],
+  "payment_ids": [
+   "P00233"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00220"
+  ],
+  "payment_ids": [
+   "P00234"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00221"
+  ],
+  "payment_ids": [
+   "P00235"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00222"
+  ],
+  "payment_ids": [
+   "P00236"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00223"
+  ],
+  "payment_ids": [
+   "P00238"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00224"
+  ],
+  "payment_ids": [
+   "P00239"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00225"
+  ],
+  "payment_ids": [
+   "P00240"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00226"
+  ],
+  "payment_ids": [
+   "P00242"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00227"
+  ],
+  "payment_ids": [
+   "P00244"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00245"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00228"
+  ],
+  "payment_ids": [
+   "P00246"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00229"
+  ],
+  "payment_ids": [
+   "P00247"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00230"
+  ],
+  "payment_ids": [
+   "P00248"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00231"
+  ],
+  "payment_ids": [
+   "P00249"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00232"
+  ],
+  "payment_ids": [
+   "P00250"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00233"
+  ],
+  "payment_ids": [
+   "P00251"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00234"
+  ],
+  "payment_ids": [
+   "P00252"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00235"
+  ],
+  "payment_ids": [
+   "P00253"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00236"
+  ],
+  "payment_ids": [
+   "P00254"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00237"
+  ],
+  "payment_ids": [
+   "P00255"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00238"
+  ],
+  "payment_ids": [
+   "P00256"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00239"
+  ],
+  "payment_ids": [
+   "P00257"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00240"
+  ],
+  "payment_ids": [
+   "P00258"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00241"
+  ],
+  "payment_ids": [
+   "P00259"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00242"
+  ],
+  "payment_ids": [
+   "P00260"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00243"
+  ],
+  "payment_ids": [
+   "P00261"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00244"
+  ],
+  "payment_ids": [
+   "P00262"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00245"
+  ],
+  "payment_ids": [
+   "P00263"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00246"
+  ],
+  "payment_ids": [
+   "P00264"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00247"
+  ],
+  "payment_ids": [
+   "P00265"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00248"
+  ],
+  "payment_ids": [
+   "P00266"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00249"
+  ],
+  "payment_ids": [
+   "P00267"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00250"
+  ],
+  "payment_ids": [
+   "P00268"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00269"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00251"
+  ],
+  "payment_ids": [
+   "P00270"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00252"
+  ],
+  "payment_ids": [
+   "P00271"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00253"
+  ],
+  "payment_ids": [
+   "P00273"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00254"
+  ],
+  "payment_ids": [
+   "P00274"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00255"
+  ],
+  "payment_ids": [
+   "P00275"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00256"
+  ],
+  "payment_ids": [
+   "P00276"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00257"
+  ],
+  "payment_ids": [
+   "P00277"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00258"
+  ],
+  "payment_ids": [
+   "P00279"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00259"
+  ],
+  "payment_ids": [
+   "P00280"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00260"
+  ],
+  "payment_ids": [
+   "P00281"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00261"
+  ],
+  "payment_ids": [
+   "P00283"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00262"
+  ],
+  "payment_ids": [
+   "P00284"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00263"
+  ],
+  "payment_ids": [
+   "P00286"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00287"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00264"
+  ],
+  "payment_ids": [
+   "P00288"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00265"
+  ],
+  "payment_ids": [
+   "P00289"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00266"
+  ],
+  "payment_ids": [
+   "P00290"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00267"
+  ],
+  "payment_ids": [
+   "P00291"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00268"
+  ],
+  "payment_ids": [
+   "P00293"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00269"
+  ],
+  "payment_ids": [
+   "P00294"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00270"
+  ],
+  "payment_ids": [
+   "P00295"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00271"
+  ],
+  "payment_ids": [
+   "P00297"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00298"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00272"
+  ],
+  "payment_ids": [
+   "P00299"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00273"
+  ],
+  "payment_ids": [
+   "P00300"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00274"
+  ],
+  "payment_ids": [
+   "P00301"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00275"
+  ],
+  "payment_ids": [
+   "P00302"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00276"
+  ],
+  "payment_ids": [
+   "P00303"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00277"
+  ],
+  "payment_ids": [
+   "P00304"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00278"
+  ],
+  "payment_ids": [
+   "P00305"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00279"
+  ],
+  "payment_ids": [
+   "P00306"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00280"
+  ],
+  "payment_ids": [
+   "P00307"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00281"
+  ],
+  "payment_ids": [
+   "P00308"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00282"
+  ],
+  "payment_ids": [
+   "P00309"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00283"
+  ],
+  "payment_ids": [
+   "P00310"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00284"
+  ],
+  "payment_ids": [
+   "P00311"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00285"
+  ],
+  "payment_ids": [
+   "P00312"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00286"
+  ],
+  "payment_ids": [
+   "P00313"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00287"
+  ],
+  "payment_ids": [
+   "P00314"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00288"
+  ],
+  "payment_ids": [
+   "P00316"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00289"
+  ],
+  "payment_ids": [
+   "P00317"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00290"
+  ],
+  "payment_ids": [
+   "P00318"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00291"
+  ],
+  "payment_ids": [
+   "P00319"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00292"
+  ],
+  "payment_ids": [
+   "P00320"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00293"
+  ],
+  "payment_ids": [
+   "P00321"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00294"
+  ],
+  "payment_ids": [
+   "P00322"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00295"
+  ],
+  "payment_ids": [
+   "P00323"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00296"
+  ],
+  "payment_ids": [
+   "P00324"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00297"
+  ],
+  "payment_ids": [
+   "P00325"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00298"
+  ],
+  "payment_ids": [
+   "P00326"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00299"
+  ],
+  "payment_ids": [
+   "P00327"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00300"
+  ],
+  "payment_ids": [
+   "P00328"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00301"
+  ],
+  "payment_ids": [
+   "P00329"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00302"
+  ],
+  "payment_ids": [
+   "P00330"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00303"
+  ],
+  "payment_ids": [
+   "P00331"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00304"
+  ],
+  "payment_ids": [
+   "P00332"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00305"
+  ],
+  "payment_ids": [
+   "P00334"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00306"
+  ],
+  "payment_ids": [
+   "P00335"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00336"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00307"
+  ],
+  "payment_ids": [
+   "P00337"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00308"
+  ],
+  "payment_ids": [
+   "P00338"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00309"
+  ],
+  "payment_ids": [
+   "P00339"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00310"
+  ],
+  "payment_ids": [
+   "P00340"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00311"
+  ],
+  "payment_ids": [
+   "P00341"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00342"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00312"
+  ],
+  "payment_ids": [
+   "P00343"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00313"
+  ],
+  "payment_ids": [
+   "P00344"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00314"
+  ],
+  "payment_ids": [
+   "P00345"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00346"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00315"
+  ],
+  "payment_ids": [
+   "P00347"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00316"
+  ],
+  "payment_ids": [
+   "P00348"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00349"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00317"
+  ],
+  "payment_ids": [
+   "P00350"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00318"
+  ],
+  "payment_ids": [
+   "P00351"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00319"
+  ],
+  "payment_ids": [
+   "P00352"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00320"
+  ],
+  "payment_ids": [
+   "P00353"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00321"
+  ],
+  "payment_ids": [
+   "P00354"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00322"
+  ],
+  "payment_ids": [
+   "P00355"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00323"
+  ],
+  "payment_ids": [
+   "P00356"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00324"
+  ],
+  "payment_ids": [
+   "P00357"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00358"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00325"
+  ],
+  "payment_ids": [
+   "P00360"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00326"
+  ],
+  "payment_ids": [
+   "P00361"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00362"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00364"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00327"
+  ],
+  "payment_ids": [
+   "P00365"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00328"
+  ],
+  "payment_ids": [
+   "P00366"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00329"
+  ],
+  "payment_ids": [
+   "P00367"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00330"
+  ],
+  "payment_ids": [
+   "P00368"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00331"
+  ],
+  "payment_ids": [
+   "P00369"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00332"
+  ],
+  "payment_ids": [
+   "P00370"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00333"
+  ],
+  "payment_ids": [
+   "P00371"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00334"
+  ],
+  "payment_ids": [
+   "P00372"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00335"
+  ],
+  "payment_ids": [
+   "P00373"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00336"
+  ],
+  "payment_ids": [
+   "P00374"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00337"
+  ],
+  "payment_ids": [
+   "P00375"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00338"
+  ],
+  "payment_ids": [
+   "P00376"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00339"
+  ],
+  "payment_ids": [
+   "P00377"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00340"
+  ],
+  "payment_ids": [
+   "P00378"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00341"
+  ],
+  "payment_ids": [
+   "P00379"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00342"
+  ],
+  "payment_ids": [
+   "P00380"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00343"
+  ],
+  "payment_ids": [
+   "P00381"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00344"
+  ],
+  "payment_ids": [
+   "P00382"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00345"
+  ],
+  "payment_ids": [
+   "P00383"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00346"
+  ],
+  "payment_ids": [
+   "P00384"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00347"
+  ],
+  "payment_ids": [
+   "P00385"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00348"
+  ],
+  "payment_ids": [
+   "P00386"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00349"
+  ],
+  "payment_ids": [
+   "P00387"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00350"
+  ],
+  "payment_ids": [
+   "P00388"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00351"
+  ],
+  "payment_ids": [
+   "P00389"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00352"
+  ],
+  "payment_ids": [
+   "P00390"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00353"
+  ],
+  "payment_ids": [
+   "P00391"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00354"
+  ],
+  "payment_ids": [
+   "P00392"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00355"
+  ],
+  "payment_ids": [
+   "P00393"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00356"
+  ],
+  "payment_ids": [
+   "P00394"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00357"
+  ],
+  "payment_ids": [
+   "P00395"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00358"
+  ],
+  "payment_ids": [
+   "P00396"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00397"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00359"
+  ],
+  "payment_ids": [
+   "P00398"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00360"
+  ],
+  "payment_ids": [
+   "P00399"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00361"
+  ],
+  "payment_ids": [
+   "P00400"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00362"
+  ],
+  "payment_ids": [
+   "P00401"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00363"
+  ],
+  "payment_ids": [
+   "P00402"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00364"
+  ],
+  "payment_ids": [
+   "P00403"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00365"
+  ],
+  "payment_ids": [
+   "P00406"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00366"
+  ],
+  "payment_ids": [
+   "P00407"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00367"
+  ],
+  "payment_ids": [
+   "P00408"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00368"
+  ],
+  "payment_ids": [
+   "P00409"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00369"
+  ],
+  "payment_ids": [
+   "P00410"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00370"
+  ],
+  "payment_ids": [
+   "P00411"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00371"
+  ],
+  "payment_ids": [
+   "P00412"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00372"
+  ],
+  "payment_ids": [
+   "P00413"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00373"
+  ],
+  "payment_ids": [
+   "P00414"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00374"
+  ],
+  "payment_ids": [
+   "P00415"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00375"
+  ],
+  "payment_ids": [
+   "P00416"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00376"
+  ],
+  "payment_ids": [
+   "P00417"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00377"
+  ],
+  "payment_ids": [
+   "P00418"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00378"
+  ],
+  "payment_ids": [
+   "P00419"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00379"
+  ],
+  "payment_ids": [
+   "P00420"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00380"
+  ],
+  "payment_ids": [
+   "P00421"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00381"
+  ],
+  "payment_ids": [
+   "P00422"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00382"
+  ],
+  "payment_ids": [
+   "P00423"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00383"
+  ],
+  "payment_ids": [
+   "P00424"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00384"
+  ],
+  "payment_ids": [
+   "P00425"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00426"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00385"
+  ],
+  "payment_ids": [
+   "P00427"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00386"
+  ],
+  "payment_ids": [
+   "P00428"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00387"
+  ],
+  "payment_ids": [
+   "P00429"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00388"
+  ],
+  "payment_ids": [
+   "P00430"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00389"
+  ],
+  "payment_ids": [
+   "P00431"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00390"
+  ],
+  "payment_ids": [
+   "P00432"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00391"
+  ],
+  "payment_ids": [
+   "P00433"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00392"
+  ],
+  "payment_ids": [
+   "P00434"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00393"
+  ],
+  "payment_ids": [
+   "P00435"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00394"
+  ],
+  "payment_ids": [
+   "P00436"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00395"
+  ],
+  "payment_ids": [
+   "P00437"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00396"
+  ],
+  "payment_ids": [
+   "P00438"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00397"
+  ],
+  "payment_ids": [
+   "P00439"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00398"
+  ],
+  "payment_ids": [
+   "P00440"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00399"
+  ],
+  "payment_ids": [
+   "P00441"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00400"
+  ],
+  "payment_ids": [
+   "P00442"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00401"
+  ],
+  "payment_ids": [
+   "P00443"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00444"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00402"
+  ],
+  "payment_ids": [
+   "P00445"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00403"
+  ],
+  "payment_ids": [
+   "P00446"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00404"
+  ],
+  "payment_ids": [
+   "P00447"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00405"
+  ],
+  "payment_ids": [
+   "P00448"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00406"
+  ],
+  "payment_ids": [
+   "P00449"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00407"
+  ],
+  "payment_ids": [
+   "P00450"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00408"
+  ],
+  "payment_ids": [
+   "P00451"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00409"
+  ],
+  "payment_ids": [
+   "P00452"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00410"
+  ],
+  "payment_ids": [
+   "P00454"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00411"
+  ],
+  "payment_ids": [
+   "P00455"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00412"
+  ],
+  "payment_ids": [
+   "P00456"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00413"
+  ],
+  "payment_ids": [
+   "P00457"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00414"
+  ],
+  "payment_ids": [
+   "P00458"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00415"
+  ],
+  "payment_ids": [
+   "P00459"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00416"
+  ],
+  "payment_ids": [
+   "P00460"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00417"
+  ],
+  "payment_ids": [
+   "P00462"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00418"
+  ],
+  "payment_ids": [
+   "P00464"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00419"
+  ],
+  "payment_ids": [
+   "P00465"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00420"
+  ],
+  "payment_ids": [
+   "P00466"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00467"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00421"
+  ],
+  "payment_ids": [
+   "P00468"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00422"
+  ],
+  "payment_ids": [
+   "P00469"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00423"
+  ],
+  "payment_ids": [
+   "P00470"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00424"
+  ],
+  "payment_ids": [
+   "P00471"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00425"
+  ],
+  "payment_ids": [
+   "P00473"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00426"
+  ],
+  "payment_ids": [
+   "P00474"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00475"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00427"
+  ],
+  "payment_ids": [
+   "P00476"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00428"
+  ],
+  "payment_ids": [
+   "P00477"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00429"
+  ],
+  "payment_ids": [
+   "P00478"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00430"
+  ],
+  "payment_ids": [
+   "P00479"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00431"
+  ],
+  "payment_ids": [
+   "P00480"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00432"
+  ],
+  "payment_ids": [
+   "P00481"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00433"
+  ],
+  "payment_ids": [
+   "P00482"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00434"
+  ],
+  "payment_ids": [
+   "P00483"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00435"
+  ],
+  "payment_ids": [
+   "P00484"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00436"
+  ],
+  "payment_ids": [
+   "P00485"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00437"
+  ],
+  "payment_ids": [
+   "P00486"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00438"
+  ],
+  "payment_ids": [
+   "P00487"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00439"
+  ],
+  "payment_ids": [
+   "P00488"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00440"
+  ],
+  "payment_ids": [
+   "P00489"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00441"
+  ],
+  "payment_ids": [
+   "P00490"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00442"
+  ],
+  "payment_ids": [
+   "P00491"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00443"
+  ],
+  "payment_ids": [
+   "P00492"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00493"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00444"
+  ],
+  "payment_ids": [
+   "P00494"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00445"
+  ],
+  "payment_ids": [
+   "P00495"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00446"
+  ],
+  "payment_ids": [
+   "P00496"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00447"
+  ],
+  "payment_ids": [
+   "P00497"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00448"
+  ],
+  "payment_ids": [
+   "P00498"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00449"
+  ],
+  "payment_ids": [
+   "P00499"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00450"
+  ],
+  "payment_ids": [
+   "P00500"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00451"
+  ],
+  "payment_ids": [
+   "P00501"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00452"
+  ],
+  "payment_ids": [
+   "P00502"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00503"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00453"
+  ],
+  "payment_ids": [
+   "P00504"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00454"
+  ],
+  "payment_ids": [
+   "P00505"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00455"
+  ],
+  "payment_ids": [
+   "P00506"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00456"
+  ],
+  "payment_ids": [
+   "P00507"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00457"
+  ],
+  "payment_ids": [
+   "P00508"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00458"
+  ],
+  "payment_ids": [
+   "P00509"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00459"
+  ],
+  "payment_ids": [
+   "P00510"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00460"
+  ],
+  "payment_ids": [
+   "P00511"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00461"
+  ],
+  "payment_ids": [
+   "P00512"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00462"
+  ],
+  "payment_ids": [
+   "P00513"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00463"
+  ],
+  "payment_ids": [
+   "P00514"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00464"
+  ],
+  "payment_ids": [
+   "P00515"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00465"
+  ],
+  "payment_ids": [
+   "P00516"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00466"
+  ],
+  "payment_ids": [
+   "P00517"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00467"
+  ],
+  "payment_ids": [
+   "P00518"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00468"
+  ],
+  "payment_ids": [
+   "P00519"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00469"
+  ],
+  "payment_ids": [
+   "P00520"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00470"
+  ],
+  "payment_ids": [
+   "P00521"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00471"
+  ],
+  "payment_ids": [
+   "P00522"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00472"
+  ],
+  "payment_ids": [
+   "P00523"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00473"
+  ],
+  "payment_ids": [
+   "P00525"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00474"
+  ],
+  "payment_ids": [
+   "P00526"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00475"
+  ],
+  "payment_ids": [
+   "P00527"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00476"
+  ],
+  "payment_ids": [
+   "P00528"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00477"
+  ],
+  "payment_ids": [
+   "P00529"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00478"
+  ],
+  "payment_ids": [
+   "P00530"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00479"
+  ],
+  "payment_ids": [
+   "P00531"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00480"
+  ],
+  "payment_ids": [
+   "P00532"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00481"
+  ],
+  "payment_ids": [
+   "P00533"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00482"
+  ],
+  "payment_ids": [
+   "P00534"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00483"
+  ],
+  "payment_ids": [
+   "P00535"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00484"
+  ],
+  "payment_ids": [
+   "P00536"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00485"
+  ],
+  "payment_ids": [
+   "P00537"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00486"
+  ],
+  "payment_ids": [
+   "P00538"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00487"
+  ],
+  "payment_ids": [
+   "P00540"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00488"
+  ],
+  "payment_ids": [
+   "P00541"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00489"
+  ],
+  "payment_ids": [
+   "P00542"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00490"
+  ],
+  "payment_ids": [
+   "P00543"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00491"
+  ],
+  "payment_ids": [
+   "P00544"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00492"
+  ],
+  "payment_ids": [
+   "P00545"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00493"
+  ],
+  "payment_ids": [
+   "P00546"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00494"
+  ],
+  "payment_ids": [
+   "P00547"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00495"
+  ],
+  "payment_ids": [
+   "P00548"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00496"
+  ],
+  "payment_ids": [
+   "P00549"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00497"
+  ],
+  "payment_ids": [
+   "P00550"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00551"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00498"
+  ],
+  "payment_ids": [
+   "P00552"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00499"
+  ],
+  "payment_ids": [
+   "P00553"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00500"
+  ],
+  "payment_ids": [
+   "P00554"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00501"
+  ],
+  "payment_ids": [
+   "P00555"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00502"
+  ],
+  "payment_ids": [
+   "P00556"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00503"
+  ],
+  "payment_ids": [
+   "P00557"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00504"
+  ],
+  "payment_ids": [
+   "P00558"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00505"
+  ],
+  "payment_ids": [
+   "P00559"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00506"
+  ],
+  "payment_ids": [
+   "P00560"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00507"
+  ],
+  "payment_ids": [
+   "P00561"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00508"
+  ],
+  "payment_ids": [
+   "P00562"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00509"
+  ],
+  "payment_ids": [
+   "P00563"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00510"
+  ],
+  "payment_ids": [
+   "P00564"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00511"
+  ],
+  "payment_ids": [
+   "P00565"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00512"
+  ],
+  "payment_ids": [
+   "P00566"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00513"
+  ],
+  "payment_ids": [
+   "P00567"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00514"
+  ],
+  "payment_ids": [
+   "P00568"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00515"
+  ],
+  "payment_ids": [
+   "P00569"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00516"
+  ],
+  "payment_ids": [
+   "P00570"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00517"
+  ],
+  "payment_ids": [
+   "P00572"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00518"
+  ],
+  "payment_ids": [
+   "P00573"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00519"
+  ],
+  "payment_ids": [
+   "P00574"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00520"
+  ],
+  "payment_ids": [
+   "P00575"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00576"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00521"
+  ],
+  "payment_ids": [
+   "P00577"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00522"
+  ],
+  "payment_ids": [
+   "P00578"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00523"
+  ],
+  "payment_ids": [
+   "P00579"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00524"
+  ],
+  "payment_ids": [
+   "P00580"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00525"
+  ],
+  "payment_ids": [
+   "P00581"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00526"
+  ],
+  "payment_ids": [
+   "P00582"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00527"
+  ],
+  "payment_ids": [
+   "P00583"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00528"
+  ],
+  "payment_ids": [
+   "P00584"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00529"
+  ],
+  "payment_ids": [
+   "P00585"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00530"
+  ],
+  "payment_ids": [
+   "P00586"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00531"
+  ],
+  "payment_ids": [
+   "P00587"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00532"
+  ],
+  "payment_ids": [
+   "P00588"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00533"
+  ],
+  "payment_ids": [
+   "P00589"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00534"
+  ],
+  "payment_ids": [
+   "P00590"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00591"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00535"
+  ],
+  "payment_ids": [
+   "P00592"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00536"
+  ],
+  "payment_ids": [
+   "P00593"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00537"
+  ],
+  "payment_ids": [
+   "P00594"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00538"
+  ],
+  "payment_ids": [
+   "P00595"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00539"
+  ],
+  "payment_ids": [
+   "P00596"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00540"
+  ],
+  "payment_ids": [
+   "P00597"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00541"
+  ],
+  "payment_ids": [
+   "P00598"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00542"
+  ],
+  "payment_ids": [
+   "P00599"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00543"
+  ],
+  "payment_ids": [
+   "P00600"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00601"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00544"
+  ],
+  "payment_ids": [
+   "P00602"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00545"
+  ],
+  "payment_ids": [
+   "P00603"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00546"
+  ],
+  "payment_ids": [
+   "P00604"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00547"
+  ],
+  "payment_ids": [
+   "P00605"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00548"
+  ],
+  "payment_ids": [
+   "P00606"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00549"
+  ],
+  "payment_ids": [
+   "P00607"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00550"
+  ],
+  "payment_ids": [
+   "P00609"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00551"
+  ],
+  "payment_ids": [
+   "P00610"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00552"
+  ],
+  "payment_ids": [
+   "P00611"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00553"
+  ],
+  "payment_ids": [
+   "P00612"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00554"
+  ],
+  "payment_ids": [
+   "P00613"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00555"
+  ],
+  "payment_ids": [
+   "P00614"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00556"
+  ],
+  "payment_ids": [
+   "P00615"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00557"
+  ],
+  "payment_ids": [
+   "P00616"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00558"
+  ],
+  "payment_ids": [
+   "P00617"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00559"
+  ],
+  "payment_ids": [
+   "P00618"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00560"
+  ],
+  "payment_ids": [
+   "P00619"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00561"
+  ],
+  "payment_ids": [
+   "P00620"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00562"
+  ],
+  "payment_ids": [
+   "P00621"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00563"
+  ],
+  "payment_ids": [
+   "P00622"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00564"
+  ],
+  "payment_ids": [
+   "P00623"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00565"
+  ],
+  "payment_ids": [
+   "P00624"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00566"
+  ],
+  "payment_ids": [
+   "P00625"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00567"
+  ],
+  "payment_ids": [
+   "P00626"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00568"
+  ],
+  "payment_ids": [
+   "P00627"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00569"
+  ],
+  "payment_ids": [
+   "P00628"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00570"
+  ],
+  "payment_ids": [
+   "P00629"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00571"
+  ],
+  "payment_ids": [
+   "P00630"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00572"
+  ],
+  "payment_ids": [
+   "P00631"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00573"
+  ],
+  "payment_ids": [
+   "P00632"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00574"
+  ],
+  "payment_ids": [
+   "P00633"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00575"
+  ],
+  "payment_ids": [
+   "P00634"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00576"
+  ],
+  "payment_ids": [
+   "P00635"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00577"
+  ],
+  "payment_ids": [
+   "P00636"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00578"
+  ],
+  "payment_ids": [
+   "P00637"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00579"
+  ],
+  "payment_ids": [
+   "P00638"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00580"
+  ],
+  "payment_ids": [
+   "P00639"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00581"
+  ],
+  "payment_ids": [
+   "P00640"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00582"
+  ],
+  "payment_ids": [
+   "P00641"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00583"
+  ],
+  "payment_ids": [
+   "P00642"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00584"
+  ],
+  "payment_ids": [
+   "P00643"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00644"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00645"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00585"
+  ],
+  "payment_ids": [
+   "P00646"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00586"
+  ],
+  "payment_ids": [
+   "P00647"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00587"
+  ],
+  "payment_ids": [
+   "P00648"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00588"
+  ],
+  "payment_ids": [
+   "P00649"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00589"
+  ],
+  "payment_ids": [
+   "P00650"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00590"
+  ],
+  "payment_ids": [
+   "P00651"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00591"
+  ],
+  "payment_ids": [
+   "P00652"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00592"
+  ],
+  "payment_ids": [
+   "P00653"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00593"
+  ],
+  "payment_ids": [
+   "P00654"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00594"
+  ],
+  "payment_ids": [
+   "P00655"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00595"
+  ],
+  "payment_ids": [
+   "P00656"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00596"
+  ],
+  "payment_ids": [
+   "P00657"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00597"
+  ],
+  "payment_ids": [
+   "P00658"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00598"
+  ],
+  "payment_ids": [
+   "P00659"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00599"
+  ],
+  "payment_ids": [
+   "P00660"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00661"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00600"
+  ],
+  "payment_ids": [
+   "P00662"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00601"
+  ],
+  "payment_ids": [
+   "P00663"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00602"
+  ],
+  "payment_ids": [
+   "P00664"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00603"
+  ],
+  "payment_ids": [
+   "P00665"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00604"
+  ],
+  "payment_ids": [
+   "P00666"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00605"
+  ],
+  "payment_ids": [
+   "P00667"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00606"
+  ],
+  "payment_ids": [
+   "P00668"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00607"
+  ],
+  "payment_ids": [
+   "P00669"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00670"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00608"
+  ],
+  "payment_ids": [
+   "P00671"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00609"
+  ],
+  "payment_ids": [
+   "P00672"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00610"
+  ],
+  "payment_ids": [
+   "P00673"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00611"
+  ],
+  "payment_ids": [
+   "P00674"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00612"
+  ],
+  "payment_ids": [
+   "P00675"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00613"
+  ],
+  "payment_ids": [
+   "P00676"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00614"
+  ],
+  "payment_ids": [
+   "P00677"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00615"
+  ],
+  "payment_ids": [
+   "P00678"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00616"
+  ],
+  "payment_ids": [
+   "P00679"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00617"
+  ],
+  "payment_ids": [
+   "P00680"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00618"
+  ],
+  "payment_ids": [
+   "P00681"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00619"
+  ],
+  "payment_ids": [
+   "P00682"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00683"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00684"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00620"
+  ],
+  "payment_ids": [
+   "P00685"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00686"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00621"
+  ],
+  "payment_ids": [
+   "P00687"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00622"
+  ],
+  "payment_ids": [
+   "P00688"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00623"
+  ],
+  "payment_ids": [
+   "P00689"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00624"
+  ],
+  "payment_ids": [
+   "P00690"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00625"
+  ],
+  "payment_ids": [
+   "P00691"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00626"
+  ],
+  "payment_ids": [
+   "P00692"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00627"
+  ],
+  "payment_ids": [
+   "P00693"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00628"
+  ],
+  "payment_ids": [
+   "P00694"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00629"
+  ],
+  "payment_ids": [
+   "P00695"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00630"
+  ],
+  "payment_ids": [
+   "P00696"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00631"
+  ],
+  "payment_ids": [
+   "P00697"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00632"
+  ],
+  "payment_ids": [
+   "P00698"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00633"
+  ],
+  "payment_ids": [
+   "P00699"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00634"
+  ],
+  "payment_ids": [
+   "P00700"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00635"
+  ],
+  "payment_ids": [
+   "P00701"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00636"
+  ],
+  "payment_ids": [
+   "P00702"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00637"
+  ],
+  "payment_ids": [
+   "P00703"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00638"
+  ],
+  "payment_ids": [
+   "P00704"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00639"
+  ],
+  "payment_ids": [
+   "P00705"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00640"
+  ],
+  "payment_ids": [
+   "P00706"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00641"
+  ],
+  "payment_ids": [
+   "P00707"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00642"
+  ],
+  "payment_ids": [
+   "P00708"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00643"
+  ],
+  "payment_ids": [
+   "P00709"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00644"
+  ],
+  "payment_ids": [
+   "P00710"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00645"
+  ],
+  "payment_ids": [
+   "P00711"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00646"
+  ],
+  "payment_ids": [
+   "P00712"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00647"
+  ],
+  "payment_ids": [
+   "P00713"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00648"
+  ],
+  "payment_ids": [
+   "P00714"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00649"
+  ],
+  "payment_ids": [
+   "P00715"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00650"
+  ],
+  "payment_ids": [
+   "P00716"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00651"
+  ],
+  "payment_ids": [
+   "P00717"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00652"
+  ],
+  "payment_ids": [
+   "P00718"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00653"
+  ],
+  "payment_ids": [
+   "P00720"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00654"
+  ],
+  "payment_ids": [
+   "P00721"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00655"
+  ],
+  "payment_ids": [
+   "P00722"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00656"
+  ],
+  "payment_ids": [
+   "P00723"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00657"
+  ],
+  "payment_ids": [
+   "P00724"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00658"
+  ],
+  "payment_ids": [
+   "P00725"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00659"
+  ],
+  "payment_ids": [
+   "P00726"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00660"
+  ],
+  "payment_ids": [
+   "P00727"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00661"
+  ],
+  "payment_ids": [
+   "P00728"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00662"
+  ],
+  "payment_ids": [
+   "P00729"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00663"
+  ],
+  "payment_ids": [
+   "P00730"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00664"
+  ],
+  "payment_ids": [
+   "P00731"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00665"
+  ],
+  "payment_ids": [
+   "P00732"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00666"
+  ],
+  "payment_ids": [
+   "P00733"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00667"
+  ],
+  "payment_ids": [
+   "P00734"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00668"
+  ],
+  "payment_ids": [
+   "P00735"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00669"
+  ],
+  "payment_ids": [
+   "P00736"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00737"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00670"
+  ],
+  "payment_ids": [
+   "P00738"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00671"
+  ],
+  "payment_ids": [
+   "P00739"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00672"
+  ],
+  "payment_ids": [
+   "P00740"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00673"
+  ],
+  "payment_ids": [
+   "P00741"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00674"
+  ],
+  "payment_ids": [
+   "P00742"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00675"
+  ],
+  "payment_ids": [
+   "P00743"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00676"
+  ],
+  "payment_ids": [
+   "P00744"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00677"
+  ],
+  "payment_ids": [
+   "P00745"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00678"
+  ],
+  "payment_ids": [
+   "P00746"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00679"
+  ],
+  "payment_ids": [
+   "P00747"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00680"
+  ],
+  "payment_ids": [
+   "P00748"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00681"
+  ],
+  "payment_ids": [
+   "P00749"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00682"
+  ],
+  "payment_ids": [
+   "P00750"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00683"
+  ],
+  "payment_ids": [
+   "P00751"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00684"
+  ],
+  "payment_ids": [
+   "P00752"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00685"
+  ],
+  "payment_ids": [
+   "P00753"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00686"
+  ],
+  "payment_ids": [
+   "P00754"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00687"
+  ],
+  "payment_ids": [
+   "P00755"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00688"
+  ],
+  "payment_ids": [
+   "P00756"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00689"
+  ],
+  "payment_ids": [
+   "P00757"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00690"
+  ],
+  "payment_ids": [
+   "P00758"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00691"
+  ],
+  "payment_ids": [
+   "P00759"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00692"
+  ],
+  "payment_ids": [
+   "P00760"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00761"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00693"
+  ],
+  "payment_ids": [
+   "P00762"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00694"
+  ],
+  "payment_ids": [
+   "P00763"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00695"
+  ],
+  "payment_ids": [
+   "P00764"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00696"
+  ],
+  "payment_ids": [
+   "P00765"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00766"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00697"
+  ],
+  "payment_ids": [
+   "P00767"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00698"
+  ],
+  "payment_ids": [
+   "P00768"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00699"
+  ],
+  "payment_ids": [
+   "P00769"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00700"
+  ],
+  "payment_ids": [
+   "P00770"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00701"
+  ],
+  "payment_ids": [
+   "P00771"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00702"
+  ],
+  "payment_ids": [
+   "P00772"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00703"
+  ],
+  "payment_ids": [
+   "P00773"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00704"
+  ],
+  "payment_ids": [
+   "P00774"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00705"
+  ],
+  "payment_ids": [
+   "P00775"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00706"
+  ],
+  "payment_ids": [
+   "P00776"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00707"
+  ],
+  "payment_ids": [
+   "P00777"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00708"
+  ],
+  "payment_ids": [
+   "P00778"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00709"
+  ],
+  "payment_ids": [
+   "P00781"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00710"
+  ],
+  "payment_ids": [
+   "P00782"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00711"
+  ],
+  "payment_ids": [
+   "P00783"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00712"
+  ],
+  "payment_ids": [
+   "P00784"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00713"
+  ],
+  "payment_ids": [
+   "P00785"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00714"
+  ],
+  "payment_ids": [
+   "P00786"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00715"
+  ],
+  "payment_ids": [
+   "P00787"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00716"
+  ],
+  "payment_ids": [
+   "P00788"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00717"
+  ],
+  "payment_ids": [
+   "P00789"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00718"
+  ],
+  "payment_ids": [
+   "P00790"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00719"
+  ],
+  "payment_ids": [
+   "P00791"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00720"
+  ],
+  "payment_ids": [
+   "P00792"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00721"
+  ],
+  "payment_ids": [
+   "P00793"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00722"
+  ],
+  "payment_ids": [
+   "P00794"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00723"
+  ],
+  "payment_ids": [
+   "P00795"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00724"
+  ],
+  "payment_ids": [
+   "P00796"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00725"
+  ],
+  "payment_ids": [
+   "P00797"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00726"
+  ],
+  "payment_ids": [
+   "P00798"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00727"
+  ],
+  "payment_ids": [
+   "P00799"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00728"
+  ],
+  "payment_ids": [
+   "P00800"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00729"
+  ],
+  "payment_ids": [
+   "P00801"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00802"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00730"
+  ],
+  "payment_ids": [
+   "P00803"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00731"
+  ],
+  "payment_ids": [
+   "P00804"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00732"
+  ],
+  "payment_ids": [
+   "P00805"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00733"
+  ],
+  "payment_ids": [
+   "P00806"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00734"
+  ],
+  "payment_ids": [
+   "P00807"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00735"
+  ],
+  "payment_ids": [
+   "P00809"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00736"
+  ],
+  "payment_ids": [
+   "P00810"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00737"
+  ],
+  "payment_ids": [
+   "P00811"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00738"
+  ],
+  "payment_ids": [
+   "P00812"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00739"
+  ],
+  "payment_ids": [
+   "P00814"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00740"
+  ],
+  "payment_ids": [
+   "P00815"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00741"
+  ],
+  "payment_ids": [
+   "P00816"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00742"
+  ],
+  "payment_ids": [
+   "P00817"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00743"
+  ],
+  "payment_ids": [
+   "P00818"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00744"
+  ],
+  "payment_ids": [
+   "P00819"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00745"
+  ],
+  "payment_ids": [
+   "P00820"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00746"
+  ],
+  "payment_ids": [
+   "P00821"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00747"
+  ],
+  "payment_ids": [
+   "P00822"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00748"
+  ],
+  "payment_ids": [
+   "P00823"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00749"
+  ],
+  "payment_ids": [
+   "P00824"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00750"
+  ],
+  "payment_ids": [
+   "P00825"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00751"
+  ],
+  "payment_ids": [
+   "P00827"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00752"
+  ],
+  "payment_ids": [
+   "P00828"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00753"
+  ],
+  "payment_ids": [
+   "P00829"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00754"
+  ],
+  "payment_ids": [
+   "P00830"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00755"
+  ],
+  "payment_ids": [
+   "P00831"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00756"
+  ],
+  "payment_ids": [
+   "P00832"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00757"
+  ],
+  "payment_ids": [
+   "P00833"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00758"
+  ],
+  "payment_ids": [
+   "P00834"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00759"
+  ],
+  "payment_ids": [
+   "P00835"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00760"
+  ],
+  "payment_ids": [
+   "P00836"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00761"
+  ],
+  "payment_ids": [
+   "P00837"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00762"
+  ],
+  "payment_ids": [
+   "P00838"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00763"
+  ],
+  "payment_ids": [
+   "P00839"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00764"
+  ],
+  "payment_ids": [
+   "P00840"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00765"
+  ],
+  "payment_ids": [
+   "P00841"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00766"
+  ],
+  "payment_ids": [
+   "P00842"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00767"
+  ],
+  "payment_ids": [
+   "P00843"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00768"
+  ],
+  "payment_ids": [
+   "P00844"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00769"
+  ],
+  "payment_ids": [
+   "P00845"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00770"
+  ],
+  "payment_ids": [
+   "P00846"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00771"
+  ],
+  "payment_ids": [
+   "P00847"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00772"
+  ],
+  "payment_ids": [
+   "P00848"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00773"
+  ],
+  "payment_ids": [
+   "P00849"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00774"
+  ],
+  "payment_ids": [
+   "P00850"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00775"
+  ],
+  "payment_ids": [
+   "P00851"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00776"
+  ],
+  "payment_ids": [
+   "P00852"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00777"
+  ],
+  "payment_ids": [
+   "P00853"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00854"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00778"
+  ],
+  "payment_ids": [
+   "P00855"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00779"
+  ],
+  "payment_ids": [
+   "P00856"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00857"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00858"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00780"
+  ],
+  "payment_ids": [
+   "P00859"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00781"
+  ],
+  "payment_ids": [
+   "P00860"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00782"
+  ],
+  "payment_ids": [
+   "P00861"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00783"
+  ],
+  "payment_ids": [
+   "P00862"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00863"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00784"
+  ],
+  "payment_ids": [
+   "P00864"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00785"
+  ],
+  "payment_ids": [
+   "P00865"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00866"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00786"
+  ],
+  "payment_ids": [
+   "P00867"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00787"
+  ],
+  "payment_ids": [
+   "P00868"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00788"
+  ],
+  "payment_ids": [
+   "P00869"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00789"
+  ],
+  "payment_ids": [
+   "P00870"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00790"
+  ],
+  "payment_ids": [
+   "P00871"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00791"
+  ],
+  "payment_ids": [
+   "P00872"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00792"
+  ],
+  "payment_ids": [
+   "P00873"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00793"
+  ],
+  "payment_ids": [
+   "P00874"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00794"
+  ],
+  "payment_ids": [
+   "P00875"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00795"
+  ],
+  "payment_ids": [
+   "P00876"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00796"
+  ],
+  "payment_ids": [
+   "P00877"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00797"
+  ],
+  "payment_ids": [
+   "P00878"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00798"
+  ],
+  "payment_ids": [
+   "P00879"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00799"
+  ],
+  "payment_ids": [
+   "P00880"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00800"
+  ],
+  "payment_ids": [
+   "P00881"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00801"
+  ],
+  "payment_ids": [
+   "P00882"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00802"
+  ],
+  "payment_ids": [
+   "P00883"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00803"
+  ],
+  "payment_ids": [
+   "P00884"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00804"
+  ],
+  "payment_ids": [
+   "P00885"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00805"
+  ],
+  "payment_ids": [
+   "P00886"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00806"
+  ],
+  "payment_ids": [
+   "P00887"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00807"
+  ],
+  "payment_ids": [
+   "P00888"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00808"
+  ],
+  "payment_ids": [
+   "P00889"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00809"
+  ],
+  "payment_ids": [
+   "P00890"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00810"
+  ],
+  "payment_ids": [
+   "P00891"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00811"
+  ],
+  "payment_ids": [
+   "P00892"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00812"
+  ],
+  "payment_ids": [
+   "P00893"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00813"
+  ],
+  "payment_ids": [
+   "P00894"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00814"
+  ],
+  "payment_ids": [
+   "P00895"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00815"
+  ],
+  "payment_ids": [
+   "P00896"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00816"
+  ],
+  "payment_ids": [
+   "P00897"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00817"
+  ],
+  "payment_ids": [
+   "P00898"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00818"
+  ],
+  "payment_ids": [
+   "P00899"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00819"
+  ],
+  "payment_ids": [
+   "P00900"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00820"
+  ],
+  "payment_ids": [
+   "P00901"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00821"
+  ],
+  "payment_ids": [
+   "P00902"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00822"
+  ],
+  "payment_ids": [
+   "P00903"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00823"
+  ],
+  "payment_ids": [
+   "P00904"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00824"
+  ],
+  "payment_ids": [
+   "P00905"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00825"
+  ],
+  "payment_ids": [
+   "P00906"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00826"
+  ],
+  "payment_ids": [
+   "P00907"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00827"
+  ],
+  "payment_ids": [
+   "P00908"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00828"
+  ],
+  "payment_ids": [
+   "P00909"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00829"
+  ],
+  "payment_ids": [
+   "P00910"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00830"
+  ],
+  "payment_ids": [
+   "P00911"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00831"
+  ],
+  "payment_ids": [
+   "P00912"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00832"
+  ],
+  "payment_ids": [
+   "P00913"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00833"
+  ],
+  "payment_ids": [
+   "P00914"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00834"
+  ],
+  "payment_ids": [
+   "P00915"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00835"
+  ],
+  "payment_ids": [
+   "P00916"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00836"
+  ],
+  "payment_ids": [
+   "P00917"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00837"
+  ],
+  "payment_ids": [
+   "P00918"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00919"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00838"
+  ],
+  "payment_ids": [
+   "P00920"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00839"
+  ],
+  "payment_ids": [
+   "P00921"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00922"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00840"
+  ],
+  "payment_ids": [
+   "P00923"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00841"
+  ],
+  "payment_ids": [
+   "P00924"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00842"
+  ],
+  "payment_ids": [
+   "P00925"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00843"
+  ],
+  "payment_ids": [
+   "P00926"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00844"
+  ],
+  "payment_ids": [
+   "P00927"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00845"
+  ],
+  "payment_ids": [
+   "P00928"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00846"
+  ],
+  "payment_ids": [
+   "P00929"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00847"
+  ],
+  "payment_ids": [
+   "P00930"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00848"
+  ],
+  "payment_ids": [
+   "P00931"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00849"
+  ],
+  "payment_ids": [
+   "P00932"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00850"
+  ],
+  "payment_ids": [
+   "P00933"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00851"
+  ],
+  "payment_ids": [
+   "P00934"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00852"
+  ],
+  "payment_ids": [
+   "P00935"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00853"
+  ],
+  "payment_ids": [
+   "P00936"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00854"
+  ],
+  "payment_ids": [
+   "P00937"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00855"
+  ],
+  "payment_ids": [
+   "P00938"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00856"
+  ],
+  "payment_ids": [
+   "P00939"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00857"
+  ],
+  "payment_ids": [
+   "P00940"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00858"
+  ],
+  "payment_ids": [
+   "P00941"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00859"
+  ],
+  "payment_ids": [
+   "P00942"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00860"
+  ],
+  "payment_ids": [
+   "P00943"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00861"
+  ],
+  "payment_ids": [
+   "P00944"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00862"
+  ],
+  "payment_ids": [
+   "P00945"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00863"
+  ],
+  "payment_ids": [
+   "P00946"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00864"
+  ],
+  "payment_ids": [
+   "P00947"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00865"
+  ],
+  "payment_ids": [
+   "P00948"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00949"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00866"
+  ],
+  "payment_ids": [
+   "P00950"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00867"
+  ],
+  "payment_ids": [
+   "P00951"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00868"
+  ],
+  "payment_ids": [
+   "P00952"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00869"
+  ],
+  "payment_ids": [
+   "P00953"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00870"
+  ],
+  "payment_ids": [
+   "P00954"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00955"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00871"
+  ],
+  "payment_ids": [
+   "P00956"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00872"
+  ],
+  "payment_ids": [
+   "P00957"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00873"
+  ],
+  "payment_ids": [
+   "P00958"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00874"
+  ],
+  "payment_ids": [
+   "P00959"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00875"
+  ],
+  "payment_ids": [
+   "P00960"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00876"
+  ],
+  "payment_ids": [
+   "P00961"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00877"
+  ],
+  "payment_ids": [
+   "P00962"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00878"
+  ],
+  "payment_ids": [
+   "P00963"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00879"
+  ],
+  "payment_ids": [
+   "P00964"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00880"
+  ],
+  "payment_ids": [
+   "P00965"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00881"
+  ],
+  "payment_ids": [
+   "P00966"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00882"
+  ],
+  "payment_ids": [
+   "P00967"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00883"
+  ],
+  "payment_ids": [
+   "P00968"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00884"
+  ],
+  "payment_ids": [
+   "P00969"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00885"
+  ],
+  "payment_ids": [
+   "P00970"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00886"
+  ],
+  "payment_ids": [
+   "P00971"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00887"
+  ],
+  "payment_ids": [
+   "P00972"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00888"
+  ],
+  "payment_ids": [
+   "P00973"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00889"
+  ],
+  "payment_ids": [
+   "P00974"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00890"
+  ],
+  "payment_ids": [
+   "P00975"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00891"
+  ],
+  "payment_ids": [
+   "P00976"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00892"
+  ],
+  "payment_ids": [
+   "P00977"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00893"
+  ],
+  "payment_ids": [
+   "P00978"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00894"
+  ],
+  "payment_ids": [
+   "P00979"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00895"
+  ],
+  "payment_ids": [
+   "P00980"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00896"
+  ],
+  "payment_ids": [
+   "P00981"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00897"
+  ],
+  "payment_ids": [
+   "P00982"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00898"
+  ],
+  "payment_ids": [
+   "P00983"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00899"
+  ],
+  "payment_ids": [
+   "P00984"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00900"
+  ],
+  "payment_ids": [
+   "P00985"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00901"
+  ],
+  "payment_ids": [
+   "P00986"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00902"
+  ],
+  "payment_ids": [
+   "P00987"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00988"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00903"
+  ],
+  "payment_ids": [
+   "P00989"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00904"
+  ],
+  "payment_ids": [
+   "P00990"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P00991"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00905"
+  ],
+  "payment_ids": [
+   "P00992"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00906"
+  ],
+  "payment_ids": [
+   "P00993"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00907"
+  ],
+  "payment_ids": [
+   "P00994"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00908"
+  ],
+  "payment_ids": [
+   "P00995"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00909"
+  ],
+  "payment_ids": [
+   "P00996"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00910"
+  ],
+  "payment_ids": [
+   "P00997"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00911"
+  ],
+  "payment_ids": [
+   "P00998"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00912"
+  ],
+  "payment_ids": [
+   "P00999"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00913"
+  ],
+  "payment_ids": [
+   "P01000"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00914"
+  ],
+  "payment_ids": [
+   "P01001"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00915"
+  ],
+  "payment_ids": [
+   "P01002"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00916"
+  ],
+  "payment_ids": [
+   "P01003"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00917"
+  ],
+  "payment_ids": [
+   "P01004"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00918"
+  ],
+  "payment_ids": [
+   "P01005"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00919"
+  ],
+  "payment_ids": [
+   "P01006"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P01007"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00920"
+  ],
+  "payment_ids": [
+   "P01008"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00921"
+  ],
+  "payment_ids": [
+   "P01009"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00922"
+  ],
+  "payment_ids": [
+   "P01010"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00923"
+  ],
+  "payment_ids": [
+   "P01011"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00924"
+  ],
+  "payment_ids": [
+   "P01012"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00925"
+  ],
+  "payment_ids": [
+   "P01013"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00926"
+  ],
+  "payment_ids": [
+   "P01014"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00927"
+  ],
+  "payment_ids": [
+   "P01015"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00928"
+  ],
+  "payment_ids": [
+   "P01016"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00929"
+  ],
+  "payment_ids": [
+   "P01017"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00930"
+  ],
+  "payment_ids": [
+   "P01018"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00931"
+  ],
+  "payment_ids": [
+   "P01019"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00932"
+  ],
+  "payment_ids": [
+   "P01020"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00933"
+  ],
+  "payment_ids": [
+   "P01021"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00934"
+  ],
+  "payment_ids": [
+   "P01022"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00935"
+  ],
+  "payment_ids": [
+   "P01023"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00936"
+  ],
+  "payment_ids": [
+   "P01024"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00937"
+  ],
+  "payment_ids": [
+   "P01025"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00938"
+  ],
+  "payment_ids": [
+   "P01026"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00939"
+  ],
+  "payment_ids": [
+   "P01027"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00940"
+  ],
+  "payment_ids": [
+   "P01028"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00941"
+  ],
+  "payment_ids": [
+   "P01029"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00942"
+  ],
+  "payment_ids": [
+   "P01030"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00943"
+  ],
+  "payment_ids": [
+   "P01031"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00944"
+  ],
+  "payment_ids": [
+   "P01032"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00945"
+  ],
+  "payment_ids": [
+   "P01033"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00946"
+  ],
+  "payment_ids": [
+   "P01034"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00947"
+  ],
+  "payment_ids": [
+   "P01035"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00948"
+  ],
+  "payment_ids": [
+   "P01036"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00949"
+  ],
+  "payment_ids": [
+   "P01037"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00950"
+  ],
+  "payment_ids": [
+   "P01038"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00951"
+  ],
+  "payment_ids": [
+   "P01039"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00952"
+  ],
+  "payment_ids": [
+   "P01040"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00953"
+  ],
+  "payment_ids": [
+   "P01041"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00954"
+  ],
+  "payment_ids": [
+   "P01042"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00955"
+  ],
+  "payment_ids": [
+   "P01043"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00956"
+  ],
+  "payment_ids": [
+   "P01044"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00957"
+  ],
+  "payment_ids": [
+   "P01045"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00958"
+  ],
+  "payment_ids": [
+   "P01046"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00959"
+  ],
+  "payment_ids": [
+   "P01047"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00960"
+  ],
+  "payment_ids": [
+   "P01048"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00961"
+  ],
+  "payment_ids": [
+   "P01049"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00962"
+  ],
+  "payment_ids": [
+   "P01050"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00963"
+  ],
+  "payment_ids": [
+   "P01051"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00964"
+  ],
+  "payment_ids": [
+   "P01052"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00965"
+  ],
+  "payment_ids": [
+   "P01053"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00966"
+  ],
+  "payment_ids": [
+   "P01054"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00967"
+  ],
+  "payment_ids": [
+   "P01055"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00968"
+  ],
+  "payment_ids": [
+   "P01056"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00969"
+  ],
+  "payment_ids": [
+   "P01057"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00970"
+  ],
+  "payment_ids": [
+   "P01058"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00971"
+  ],
+  "payment_ids": [
+   "P01059"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00972"
+  ],
+  "payment_ids": [
+   "P01060"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B00973"
+  ],
+  "payment_ids": [
+   "P01061"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00974"
+  ],
+  "payment_ids": [
+   "P01062"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00975"
+  ],
+  "payment_ids": [
+   "P01063"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00976"
+  ],
+  "payment_ids": [
+   "P01064"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00977"
+  ],
+  "payment_ids": [
+   "P01065"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00978"
+  ],
+  "payment_ids": [
+   "P01066"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00979"
+  ],
+  "payment_ids": [
+   "P01067"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P01068"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00980"
+  ],
+  "payment_ids": [
+   "P01069"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00981"
+  ],
+  "payment_ids": [
+   "P01070"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00982"
+  ],
+  "payment_ids": [
+   "P01071"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00983"
+  ],
+  "payment_ids": [
+   "P01072"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00984"
+  ],
+  "payment_ids": [
+   "P01073"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P01074"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B00985"
+  ],
+  "payment_ids": [
+   "P01075"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00986"
+  ],
+  "payment_ids": [
+   "P01076"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00987"
+  ],
+  "payment_ids": [
+   "P01077"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00988"
+  ],
+  "payment_ids": [
+   "P01078"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00989"
+  ],
+  "payment_ids": [
+   "P01079"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00990"
+  ],
+  "payment_ids": [
+   "P01080"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00991"
+  ],
+  "payment_ids": [
+   "P01081"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00992"
+  ],
+  "payment_ids": [
+   "P01082"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00993"
+  ],
+  "payment_ids": [
+   "P01083"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B00994"
+  ],
+  "payment_ids": [
+   "P01084"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00995"
+  ],
+  "payment_ids": [
+   "P01085"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00996"
+  ],
+  "payment_ids": [
+   "P01086"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00997"
+  ],
+  "payment_ids": [
+   "P01087"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00998"
+  ],
+  "payment_ids": [
+   "P01088"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B00999"
+  ],
+  "payment_ids": [
+   "P01089"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01000"
+  ],
+  "payment_ids": [
+   "P01090"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P01091"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B01001"
+  ],
+  "payment_ids": [
+   "P01092"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01002"
+  ],
+  "payment_ids": [
+   "P01093"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01003"
+  ],
+  "payment_ids": [
+   "P01094"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01004"
+  ],
+  "payment_ids": [
+   "P01095"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P01096"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B01005"
+  ],
+  "payment_ids": [
+   "P01097"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01006"
+  ],
+  "payment_ids": [
+   "P01098"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P01099"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B01007"
+  ],
+  "payment_ids": [
+   "P01100"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01008"
+  ],
+  "payment_ids": [
+   "P01101"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01009"
+  ],
+  "payment_ids": [
+   "P01102"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01010"
+  ],
+  "payment_ids": [
+   "P01103"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01011"
+  ],
+  "payment_ids": [
+   "P01104"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01012"
+  ],
+  "payment_ids": [
+   "P01105"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01013"
+  ],
+  "payment_ids": [
+   "P01106"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01014"
+  ],
+  "payment_ids": [
+   "P01107"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P01108"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B01015"
+  ],
+  "payment_ids": [
+   "P01109"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01016"
+  ],
+  "payment_ids": [
+   "P01110"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01017"
+  ],
+  "payment_ids": [
+   "P01111"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01018"
+  ],
+  "payment_ids": [
+   "P01112"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01019"
+  ],
+  "payment_ids": [
+   "P01113"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01020"
+  ],
+  "payment_ids": [
+   "P01114"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01021"
+  ],
+  "payment_ids": [
+   "P01115"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [],
+  "payment_ids": [
+   "P01116"
+  ],
+  "type": "outstanding"
+ },
+ {
+  "bank_ids": [
+   "B01022"
+  ],
+  "payment_ids": [
+   "P01117"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01023"
+  ],
+  "payment_ids": [
+   "P01118"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01024"
+  ],
+  "payment_ids": [
+   "P01119"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01025"
+  ],
+  "payment_ids": [
+   "P01120"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01026"
+  ],
+  "payment_ids": [
+   "P01121"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B01027"
+  ],
+  "payment_ids": [
+   "P01122"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01028"
+  ],
+  "payment_ids": [
+   "P01123"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01029"
+  ],
+  "payment_ids": [
+   "P01124"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01030"
+  ],
+  "payment_ids": [
+   "P01125"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01031"
+  ],
+  "payment_ids": [
+   "P01126"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01032"
+  ],
+  "payment_ids": [
+   "P01127"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01033"
+  ],
+  "payment_ids": [
+   "P01128"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01034"
+  ],
+  "payment_ids": [
+   "P01129"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01035"
+  ],
+  "payment_ids": [
+   "P01130"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01036"
+  ],
+  "payment_ids": [
+   "P01131"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01037"
+  ],
+  "payment_ids": [
+   "P01132"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01038"
+  ],
+  "payment_ids": [
+   "P01133"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01039"
+  ],
+  "payment_ids": [
+   "P01134"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01040"
+  ],
+  "payment_ids": [
+   "P01135"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01041"
+  ],
+  "payment_ids": [
+   "P01136"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01042"
+  ],
+  "payment_ids": [
+   "P01137"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01043"
+  ],
+  "payment_ids": [
+   "P01138"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01044"
+  ],
+  "payment_ids": [
+   "P01139"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01045"
+  ],
+  "payment_ids": [
+   "P01140"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01046"
+  ],
+  "payment_ids": [
+   "P01141"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01047"
+  ],
+  "payment_ids": [
+   "P01142"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01048"
+  ],
+  "payment_ids": [
+   "P01143"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01049"
+  ],
+  "payment_ids": [
+   "P01144"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01050"
+  ],
+  "payment_ids": [
+   "P01145"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01051"
+  ],
+  "payment_ids": [
+   "P01146"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01052"
+  ],
+  "payment_ids": [
+   "P01147"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01053"
+  ],
+  "payment_ids": [
+   "P01148"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01054"
+  ],
+  "payment_ids": [
+   "P01149"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01055"
+  ],
+  "payment_ids": [
+   "P01150"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01056"
+  ],
+  "payment_ids": [
+   "P01151"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01057"
+  ],
+  "payment_ids": [
+   "P01152"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01058"
+  ],
+  "payment_ids": [
+   "P01153"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01059"
+  ],
+  "payment_ids": [
+   "P01154"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01060"
+  ],
+  "payment_ids": [
+   "P01155"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01061"
+  ],
+  "payment_ids": [
+   "P01156"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01062"
+  ],
+  "payment_ids": [
+   "P01157"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01063"
+  ],
+  "payment_ids": [
+   "P01158"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01064"
+  ],
+  "payment_ids": [
+   "P01159"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01065"
+  ],
+  "payment_ids": [
+   "P01160"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01066"
+  ],
+  "payment_ids": [
+   "P01161"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01067"
+  ],
+  "payment_ids": [
+   "P01162"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01068"
+  ],
+  "payment_ids": [
+   "P01163"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01069"
+  ],
+  "payment_ids": [
+   "P01164"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01070"
+  ],
+  "payment_ids": [
+   "P01165"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01071"
+  ],
+  "payment_ids": [
+   "P01166"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01072"
+  ],
+  "payment_ids": [
+   "P01167"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01073"
+  ],
+  "payment_ids": [
+   "P01168"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01074"
+  ],
+  "payment_ids": [
+   "P01169"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01075"
+  ],
+  "payment_ids": [
+   "P01170"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01076"
+  ],
+  "payment_ids": [
+   "P01171"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01077"
+  ],
+  "payment_ids": [
+   "P01172"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01078"
+  ],
+  "payment_ids": [
+   "P01173"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01079"
+  ],
+  "payment_ids": [
+   "P01174"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01080"
+  ],
+  "payment_ids": [
+   "P01175"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01081"
+  ],
+  "payment_ids": [
+   "P01176"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01082"
+  ],
+  "payment_ids": [
+   "P01177"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01083"
+  ],
+  "payment_ids": [
+   "P01178"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01084"
+  ],
+  "payment_ids": [
+   "P01179"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01085"
+  ],
+  "payment_ids": [
+   "P01180"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01086"
+  ],
+  "payment_ids": [
+   "P01181"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01087"
+  ],
+  "payment_ids": [
+   "P01182"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01088"
+  ],
+  "payment_ids": [
+   "P01183"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01089"
+  ],
+  "payment_ids": [
+   "P01184"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01090"
+  ],
+  "payment_ids": [
+   "P01185"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01091"
+  ],
+  "payment_ids": [
+   "P01186"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01092"
+  ],
+  "payment_ids": [
+   "P01187"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01093"
+  ],
+  "payment_ids": [
+   "P01188"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01094"
+  ],
+  "payment_ids": [
+   "P01189"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01095"
+  ],
+  "payment_ids": [
+   "P01190"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01096"
+  ],
+  "payment_ids": [
+   "P01191"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01097"
+  ],
+  "payment_ids": [
+   "P01192"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01098"
+  ],
+  "payment_ids": [
+   "P01193"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01099"
+  ],
+  "payment_ids": [
+   "P01194"
+  ],
+  "type": "check"
+ },
+ {
+  "bank_ids": [
+   "B01100"
+  ],
+  "payment_ids": [
+   "P01195"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01101"
+  ],
+  "payment_ids": [
+   "P01196"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01102"
+  ],
+  "payment_ids": [
+   "P01197"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01103"
+  ],
+  "payment_ids": [
+   "P01198"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01104"
+  ],
+  "payment_ids": [
+   "P01199"
+  ],
+  "type": "wire_fee"
+ },
+ {
+  "bank_ids": [
+   "B01105"
+  ],
+  "payment_ids": [
+   "P01200"
+  ],
+  "type": "exact"
+ },
+ {
+  "bank_ids": [
+   "B01106"
+  ],
+  "payment_ids": [],
+  "type": "unrecorded"
+ },
+ {
+  "bank_ids": [
+   "B01107"
+  ],
+  "payment_ids": [],
+  "type": "unrecorded"
+ },
+ {
+  "bank_ids": [
+   "B01108"
+  ],
+  "payment_ids": [],
+  "type": "unrecorded"
+ },
+ {
+  "bank_ids": [
+   "B01109"
+  ],
+  "payment_ids": [],
+  "type": "unrecorded"
+ },
+ {
+  "bank_ids": [
+   "B01110"
+  ],
+  "payment_ids": [],
+  "type": "unrecorded"
+ },
+ {
+  "bank_ids": [
+   "B01111"
+  ],
+  "payment_ids": [],
+  "type": "unrecorded"
+ },
+ {
+  "bank_ids": [
+   "B01112"
+  ],
+  "payment_ids": [],
+  "type": "unrecorded"
+ },
+ {
+  "bank_ids": [
+   "B01113"
+  ],
+  "payment_ids": [],
+  "type": "unrecorded"
+ },
+ {
+  "bank_ids": [
+   "B01114"
+  ],
+  "payment_ids": [],
+  "type": "unrecorded"
+ }
+]

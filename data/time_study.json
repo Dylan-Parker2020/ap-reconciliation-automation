@@ -1,0 +1,14 @@
+{
+  "_note": "Estimated minutes for the manual process. Replace these with your own stopwatch timings; the case study table recalculates from this file.",
+  "manual": {
+    "export_and_format_files_min": 30,
+    "seconds_per_line_to_tick_exact_matches": 6,
+    "minutes_per_non_exact_item_to_investigate": 2,
+    "write_up_and_review_min": 45
+  },
+  "automated": {
+    "minutes_per_exception_to_review": 1,
+    "spot_check_and_sign_off_min": 30
+  },
+  "runs_per_year": 12
+}
